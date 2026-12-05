@@ -9454,8 +9454,8 @@
       "其他服务业",
       "重庆"
     ],
-    "score": 83,
-    "featured": true,
+    "score": 78,
+    "featured": false,
     "createdAt": "2026-11-27T10:17:46.000Z"
   },
   {
@@ -9479,8 +9479,8 @@
       "广东",
       "深圳"
     ],
-    "score": 84,
-    "featured": true,
+    "score": 79,
+    "featured": false,
     "createdAt": "2026-11-27T09:16:29.000Z"
   },
   {
@@ -9502,7 +9502,7 @@
       "其他",
       "珠海市"
     ],
-    "score": 85,
+    "score": 80,
     "featured": true,
     "createdAt": "2026-11-27T09:09:37.000Z"
   },
@@ -18034,8 +18034,8 @@
       "建筑业",
       "北京"
     ],
-    "score": 82,
-    "featured": true,
+    "score": 77,
+    "featured": false,
     "createdAt": "2026-11-20T13:52:11.000Z"
   },
   {
