@@ -9230,8 +9230,8 @@
       "化学原料和化学制品制造业",
       "昌吉"
     ],
-    "score": 81,
-    "featured": true,
+    "score": 76,
+    "featured": false,
     "createdAt": "2026-11-28T00:00:00.000Z"
   },
   {
@@ -9254,8 +9254,8 @@
       "制造业",
       "上海"
     ],
-    "score": 81,
-    "featured": true,
+    "score": 76,
+    "featured": false,
     "createdAt": "2026-11-28T00:00:00.000Z"
   },
   {
@@ -9278,8 +9278,8 @@
       "制造业",
       "北京"
     ],
-    "score": 80,
-    "featured": true,
+    "score": 75,
+    "featured": false,
     "createdAt": "2026-11-28T00:00:00.000Z"
   },
   {
@@ -9304,7 +9304,7 @@
       "苏州",
       "广州"
     ],
-    "score": 73,
+    "score": 68,
     "featured": false,
     "createdAt": "2026-11-27T18:03:24.000Z"
   },
@@ -9330,7 +9330,7 @@
       "苏州",
       "广州"
     ],
-    "score": 72,
+    "score": 67,
     "featured": false,
     "createdAt": "2026-11-27T18:02:47.000Z"
   },
@@ -9356,7 +9356,7 @@
       "上海",
       "苏州"
     ],
-    "score": 72,
+    "score": 67,
     "featured": false,
     "createdAt": "2026-11-27T18:02:28.000Z"
   },
@@ -9382,7 +9382,7 @@
       "广州",
       "成都"
     ],
-    "score": 71,
+    "score": 66,
     "featured": false,
     "createdAt": "2026-11-27T18:00:13.000Z"
   },
@@ -9408,7 +9408,7 @@
       "苏州",
       "广州"
     ],
-    "score": 73,
+    "score": 68,
     "featured": false,
     "createdAt": "2026-11-27T17:58:44.000Z"
   },
@@ -9431,8 +9431,8 @@
       "土木工程建筑业",
       "中国"
     ],
-    "score": 83,
-    "featured": true,
+    "score": 78,
+    "featured": false,
     "createdAt": "2026-11-27T15:15:14.000Z"
   },
   {
@@ -40679,54 +40679,6 @@
     "createdAt": "2026-11-05T00:00:00.000Z"
   },
   {
-    "id": "guopin-225750266421446028",
-    "title": "东莞证券股份有限公司江门江海证券营业部 — 【国资】证券理财顾问",
-    "summary": "企业性质：国企。行业：其他金融业。工作地点：江门-江海区。薪资：5000-7000元/月。学历：本科。规模：2000-5000人。",
-    "url": "https://www.iguopin.com/job/detail?id=225750266421446028",
-    "source": "国聘",
-    "sourceHandle": "@guopin",
-    "channel": "campus",
-    "category": "finance",
-    "companyType": "state",
-    "location": "江门-江海区",
-    "deadline": "2027/02/02",
-    "tags": [
-      "东莞证券股份有限公司江门江海证券营业部",
-      "校招",
-      "国企",
-      "金融",
-      "其他金融业",
-      "江门"
-    ],
-    "score": 77,
-    "featured": false,
-    "createdAt": "2026-11-05T00:00:00.000Z"
-  },
-  {
-    "id": "guopin-225738708295353733",
-    "title": "江铃控股有限公司 — STA工程师",
-    "summary": "企业性质：国企。行业：汽车制造业。工作地点：南昌-南昌县。薪资：5000-10000元/月。学历：本科。规模：2000-5000人。",
-    "url": "https://www.iguopin.com/job/detail?id=225738708295353733",
-    "source": "国聘",
-    "sourceHandle": "@guopin",
-    "channel": "campus",
-    "category": "auto_ic",
-    "companyType": "state",
-    "location": "南昌-南昌县",
-    "deadline": "2026/12/31",
-    "tags": [
-      "江铃控股有限公司",
-      "校招",
-      "国企",
-      "车企/IC",
-      "汽车制造业",
-      "南昌"
-    ],
-    "score": 77,
-    "featured": false,
-    "createdAt": "2026-11-05T00:00:00.000Z"
-  },
-  {
     "id": "guopin-225700949476246909",
     "title": "四川航天职业技术学院（四川航天高级技工学校） — 计算机专业大学教师",
     "summary": "企业性质：事业单位。行业：教育。工作地点：德阳-广汉市。薪资：15000-16000元/月。学历：博士。规模：300-500人。",
@@ -40747,78 +40699,6 @@
       "德阳"
     ],
     "score": 77,
-    "featured": false,
-    "createdAt": "2026-11-05T00:00:00.000Z"
-  },
-  {
-    "id": "guopin-225738710090515845",
-    "title": "江铃控股有限公司 — 人力资源专员",
-    "summary": "企业性质：国企。行业：汽车制造业。工作地点：南昌-南昌县。薪资：5000-10000元/月。学历：本科。规模：2000-5000人。",
-    "url": "https://www.iguopin.com/job/detail?id=225738710090515845",
-    "source": "国聘",
-    "sourceHandle": "@guopin",
-    "channel": "campus",
-    "category": "auto_ic",
-    "companyType": "state",
-    "location": "南昌-南昌县",
-    "deadline": "2026/12/31",
-    "tags": [
-      "江铃控股有限公司",
-      "校招",
-      "国企",
-      "车企/IC",
-      "汽车制造业",
-      "南昌"
-    ],
-    "score": 76,
-    "featured": false,
-    "createdAt": "2026-11-05T00:00:00.000Z"
-  },
-  {
-    "id": "guopin-225738708949665157",
-    "title": "江铃控股有限公司 — 物流规划工程师",
-    "summary": "企业性质：国企。行业：汽车制造业。工作地点：南昌-南昌县。薪资：5000-10000元/月。学历：本科。规模：2000-5000人。",
-    "url": "https://www.iguopin.com/job/detail?id=225738708949665157",
-    "source": "国聘",
-    "sourceHandle": "@guopin",
-    "channel": "campus",
-    "category": "auto_ic",
-    "companyType": "state",
-    "location": "南昌-南昌县",
-    "deadline": "2026/12/31",
-    "tags": [
-      "江铃控股有限公司",
-      "校招",
-      "国企",
-      "车企/IC",
-      "汽车制造业",
-      "南昌"
-    ],
-    "score": 76,
-    "featured": false,
-    "createdAt": "2026-11-05T00:00:00.000Z"
-  },
-  {
-    "id": "guopin-225738706953176453",
-    "title": "江铃控股有限公司 — 机电设备工程师",
-    "summary": "企业性质：国企。行业：汽车制造业。工作地点：南昌-南昌县。薪资：5000-10000元/月。学历：本科。规模：2000-5000人。",
-    "url": "https://www.iguopin.com/job/detail?id=225738706953176453",
-    "source": "国聘",
-    "sourceHandle": "@guopin",
-    "channel": "campus",
-    "category": "auto_ic",
-    "companyType": "state",
-    "location": "南昌-南昌县",
-    "deadline": "2026/12/31",
-    "tags": [
-      "江铃控股有限公司",
-      "校招",
-      "国企",
-      "车企/IC",
-      "汽车制造业",
-      "南昌"
-    ],
-    "score": 76,
     "featured": false,
     "createdAt": "2026-11-05T00:00:00.000Z"
   },
@@ -40847,30 +40727,6 @@
     "createdAt": "2026-11-05T00:00:00.000Z"
   },
   {
-    "id": "guopin-225749922438186380",
-    "title": "东莞证券股份有限公司江门江海证券营业部 — 【国资】证券理财顾问",
-    "summary": "企业性质：国企。行业：其他金融业。工作地点：江门-江海区。薪资：5000-7000元/月。学历：本科。规模：2000-5000人。",
-    "url": "https://www.iguopin.com/job/detail?id=225749922438186380",
-    "source": "国聘",
-    "sourceHandle": "@guopin",
-    "channel": "campus",
-    "category": "finance",
-    "companyType": "state",
-    "location": "江门-江海区",
-    "deadline": "2027/02/02",
-    "tags": [
-      "东莞证券股份有限公司江门江海证券营业部",
-      "校招",
-      "国企",
-      "金融",
-      "其他金融业",
-      "江门"
-    ],
-    "score": 75,
-    "featured": false,
-    "createdAt": "2026-11-05T00:00:00.000Z"
-  },
-  {
     "id": "guopin-225708551920682360",
     "title": "华泰保险经纪有限公司 — 海事业务岗",
     "summary": "企业性质：中外合资。行业：保险业。工作地点：北京-西城区。薪资：6000-8000元/月。学历：本科。规模：500-1000人。",
@@ -40891,78 +40747,6 @@
       "北京"
     ],
     "score": 75,
-    "featured": false,
-    "createdAt": "2026-11-05T00:00:00.000Z"
-  },
-  {
-    "id": "guopin-225738706533746053",
-    "title": "江铃控股有限公司 — 工艺工程师",
-    "summary": "企业性质：国企。行业：汽车制造业。工作地点：南昌-南昌县。薪资：5000-10000元/月。学历：本科。规模：2000-5000人。",
-    "url": "https://www.iguopin.com/job/detail?id=225738706533746053",
-    "source": "国聘",
-    "sourceHandle": "@guopin",
-    "channel": "campus",
-    "category": "auto_ic",
-    "companyType": "state",
-    "location": "南昌-南昌县",
-    "deadline": "2026/12/31",
-    "tags": [
-      "江铃控股有限公司",
-      "校招",
-      "国企",
-      "车企/IC",
-      "汽车制造业",
-      "南昌"
-    ],
-    "score": 74,
-    "featured": false,
-    "createdAt": "2026-11-05T00:00:00.000Z"
-  },
-  {
-    "id": "guopin-225738710442837381",
-    "title": "江铃控股有限公司 — 党务管理干事",
-    "summary": "企业性质：国企。行业：汽车制造业。工作地点：南昌-南昌县。薪资：5000-10000元/月。学历：本科。规模：2000-5000人。",
-    "url": "https://www.iguopin.com/job/detail?id=225738710442837381",
-    "source": "国聘",
-    "sourceHandle": "@guopin",
-    "channel": "campus",
-    "category": "auto_ic",
-    "companyType": "state",
-    "location": "南昌-南昌县",
-    "deadline": "2026/12/31",
-    "tags": [
-      "江铃控股有限公司",
-      "校招",
-      "国企",
-      "车企/IC",
-      "汽车制造业",
-      "南昌"
-    ],
-    "score": 73,
-    "featured": false,
-    "createdAt": "2026-11-05T00:00:00.000Z"
-  },
-  {
-    "id": "guopin-225738707540379013",
-    "title": "江铃控股有限公司 — 安全工程师",
-    "summary": "企业性质：国企。行业：汽车制造业。工作地点：南昌-南昌县。薪资：5000-10000元/月。学历：本科。规模：2000-5000人。",
-    "url": "https://www.iguopin.com/job/detail?id=225738707540379013",
-    "source": "国聘",
-    "sourceHandle": "@guopin",
-    "channel": "campus",
-    "category": "auto_ic",
-    "companyType": "state",
-    "location": "南昌-南昌县",
-    "deadline": "2026/12/31",
-    "tags": [
-      "江铃控股有限公司",
-      "校招",
-      "国企",
-      "车企/IC",
-      "汽车制造业",
-      "南昌"
-    ],
-    "score": 73,
     "featured": false,
     "createdAt": "2026-11-05T00:00:00.000Z"
   },
@@ -40991,6 +40775,222 @@
     "createdAt": "2026-11-05T00:00:00.000Z"
   },
   {
+    "id": "guopin-225750266421446028",
+    "title": "东莞证券股份有限公司江门江海证券营业部 — 【国资】证券理财顾问",
+    "summary": "企业性质：国企。行业：其他金融业。工作地点：江门-江海区。薪资：5000-7000元/月。学历：本科。规模：2000-5000人。",
+    "url": "https://www.iguopin.com/job/detail?id=225750266421446028",
+    "source": "国聘",
+    "sourceHandle": "@guopin",
+    "channel": "campus",
+    "category": "finance",
+    "companyType": "state",
+    "location": "江门-江海区",
+    "deadline": "2027/02/02",
+    "tags": [
+      "东莞证券股份有限公司江门江海证券营业部",
+      "校招",
+      "国企",
+      "金融",
+      "其他金融业",
+      "江门"
+    ],
+    "score": 72,
+    "featured": false,
+    "createdAt": "2026-11-05T00:00:00.000Z"
+  },
+  {
+    "id": "guopin-225738708295353733",
+    "title": "江铃控股有限公司 — STA工程师",
+    "summary": "企业性质：国企。行业：汽车制造业。工作地点：南昌-南昌县。薪资：5000-10000元/月。学历：本科。规模：2000-5000人。",
+    "url": "https://www.iguopin.com/job/detail?id=225738708295353733",
+    "source": "国聘",
+    "sourceHandle": "@guopin",
+    "channel": "campus",
+    "category": "auto_ic",
+    "companyType": "state",
+    "location": "南昌-南昌县",
+    "deadline": "2026/12/31",
+    "tags": [
+      "江铃控股有限公司",
+      "校招",
+      "国企",
+      "车企/IC",
+      "汽车制造业",
+      "南昌"
+    ],
+    "score": 72,
+    "featured": false,
+    "createdAt": "2026-11-05T00:00:00.000Z"
+  },
+  {
+    "id": "guopin-225738710090515845",
+    "title": "江铃控股有限公司 — 人力资源专员",
+    "summary": "企业性质：国企。行业：汽车制造业。工作地点：南昌-南昌县。薪资：5000-10000元/月。学历：本科。规模：2000-5000人。",
+    "url": "https://www.iguopin.com/job/detail?id=225738710090515845",
+    "source": "国聘",
+    "sourceHandle": "@guopin",
+    "channel": "campus",
+    "category": "auto_ic",
+    "companyType": "state",
+    "location": "南昌-南昌县",
+    "deadline": "2026/12/31",
+    "tags": [
+      "江铃控股有限公司",
+      "校招",
+      "国企",
+      "车企/IC",
+      "汽车制造业",
+      "南昌"
+    ],
+    "score": 71,
+    "featured": false,
+    "createdAt": "2026-11-05T00:00:00.000Z"
+  },
+  {
+    "id": "guopin-225738708949665157",
+    "title": "江铃控股有限公司 — 物流规划工程师",
+    "summary": "企业性质：国企。行业：汽车制造业。工作地点：南昌-南昌县。薪资：5000-10000元/月。学历：本科。规模：2000-5000人。",
+    "url": "https://www.iguopin.com/job/detail?id=225738708949665157",
+    "source": "国聘",
+    "sourceHandle": "@guopin",
+    "channel": "campus",
+    "category": "auto_ic",
+    "companyType": "state",
+    "location": "南昌-南昌县",
+    "deadline": "2026/12/31",
+    "tags": [
+      "江铃控股有限公司",
+      "校招",
+      "国企",
+      "车企/IC",
+      "汽车制造业",
+      "南昌"
+    ],
+    "score": 71,
+    "featured": false,
+    "createdAt": "2026-11-05T00:00:00.000Z"
+  },
+  {
+    "id": "guopin-225738706953176453",
+    "title": "江铃控股有限公司 — 机电设备工程师",
+    "summary": "企业性质：国企。行业：汽车制造业。工作地点：南昌-南昌县。薪资：5000-10000元/月。学历：本科。规模：2000-5000人。",
+    "url": "https://www.iguopin.com/job/detail?id=225738706953176453",
+    "source": "国聘",
+    "sourceHandle": "@guopin",
+    "channel": "campus",
+    "category": "auto_ic",
+    "companyType": "state",
+    "location": "南昌-南昌县",
+    "deadline": "2026/12/31",
+    "tags": [
+      "江铃控股有限公司",
+      "校招",
+      "国企",
+      "车企/IC",
+      "汽车制造业",
+      "南昌"
+    ],
+    "score": 71,
+    "featured": false,
+    "createdAt": "2026-11-05T00:00:00.000Z"
+  },
+  {
+    "id": "guopin-225749922438186380",
+    "title": "东莞证券股份有限公司江门江海证券营业部 — 【国资】证券理财顾问",
+    "summary": "企业性质：国企。行业：其他金融业。工作地点：江门-江海区。薪资：5000-7000元/月。学历：本科。规模：2000-5000人。",
+    "url": "https://www.iguopin.com/job/detail?id=225749922438186380",
+    "source": "国聘",
+    "sourceHandle": "@guopin",
+    "channel": "campus",
+    "category": "finance",
+    "companyType": "state",
+    "location": "江门-江海区",
+    "deadline": "2027/02/02",
+    "tags": [
+      "东莞证券股份有限公司江门江海证券营业部",
+      "校招",
+      "国企",
+      "金融",
+      "其他金融业",
+      "江门"
+    ],
+    "score": 70,
+    "featured": false,
+    "createdAt": "2026-11-05T00:00:00.000Z"
+  },
+  {
+    "id": "guopin-225738706533746053",
+    "title": "江铃控股有限公司 — 工艺工程师",
+    "summary": "企业性质：国企。行业：汽车制造业。工作地点：南昌-南昌县。薪资：5000-10000元/月。学历：本科。规模：2000-5000人。",
+    "url": "https://www.iguopin.com/job/detail?id=225738706533746053",
+    "source": "国聘",
+    "sourceHandle": "@guopin",
+    "channel": "campus",
+    "category": "auto_ic",
+    "companyType": "state",
+    "location": "南昌-南昌县",
+    "deadline": "2026/12/31",
+    "tags": [
+      "江铃控股有限公司",
+      "校招",
+      "国企",
+      "车企/IC",
+      "汽车制造业",
+      "南昌"
+    ],
+    "score": 69,
+    "featured": false,
+    "createdAt": "2026-11-05T00:00:00.000Z"
+  },
+  {
+    "id": "guopin-225738710442837381",
+    "title": "江铃控股有限公司 — 党务管理干事",
+    "summary": "企业性质：国企。行业：汽车制造业。工作地点：南昌-南昌县。薪资：5000-10000元/月。学历：本科。规模：2000-5000人。",
+    "url": "https://www.iguopin.com/job/detail?id=225738710442837381",
+    "source": "国聘",
+    "sourceHandle": "@guopin",
+    "channel": "campus",
+    "category": "auto_ic",
+    "companyType": "state",
+    "location": "南昌-南昌县",
+    "deadline": "2026/12/31",
+    "tags": [
+      "江铃控股有限公司",
+      "校招",
+      "国企",
+      "车企/IC",
+      "汽车制造业",
+      "南昌"
+    ],
+    "score": 68,
+    "featured": false,
+    "createdAt": "2026-11-05T00:00:00.000Z"
+  },
+  {
+    "id": "guopin-225738707540379013",
+    "title": "江铃控股有限公司 — 安全工程师",
+    "summary": "企业性质：国企。行业：汽车制造业。工作地点：南昌-南昌县。薪资：5000-10000元/月。学历：本科。规模：2000-5000人。",
+    "url": "https://www.iguopin.com/job/detail?id=225738707540379013",
+    "source": "国聘",
+    "sourceHandle": "@guopin",
+    "channel": "campus",
+    "category": "auto_ic",
+    "companyType": "state",
+    "location": "南昌-南昌县",
+    "deadline": "2026/12/31",
+    "tags": [
+      "江铃控股有限公司",
+      "校招",
+      "国企",
+      "车企/IC",
+      "汽车制造业",
+      "南昌"
+    ],
+    "score": 68,
+    "featured": false,
+    "createdAt": "2026-11-05T00:00:00.000Z"
+  },
+  {
     "id": "guopin-225745247114626441",
     "title": "国药集团动物保健股份有限公司 — 生产技术员",
     "summary": "企业性质：股份制企业。行业：医药制造业。工作地点：武汉-江夏区。薪资面议。学历：本科。规模：300-500人。",
@@ -41010,7 +41010,7 @@
       "医药制造业",
       "武汉"
     ],
-    "score": 61,
+    "score": 56,
     "featured": false,
     "createdAt": "2026-11-05T00:00:00.000Z"
   },
