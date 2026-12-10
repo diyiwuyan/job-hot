@@ -1,5 +1,194 @@
 [
   {
+    "id": "nowcoder-2713",
+    "title": "中国航空器材集团 — 27届秋招 今日收录",
+    "summary": "航空央企航材保障平台，薪资稳定福利齐全，飞机采购与共享项目充足。。招聘批次：27届秋招 今日收录。工作地点：沈阳、江门、成都、西安、北京、上海、天津。招聘岗位：后端开发、测试、数据、运维、技术支持等。",
+    "url": "https://casc.iguopin.com/job",
+    "source": "牛客网",
+    "sourceHandle": "@nowcoder",
+    "channel": "campus",
+    "category": "internet",
+    "companyType": "state",
+    "location": "沈阳、江门、成都、西安、北京、上海、天津",
+    "deadline": "2027/01/09",
+    "tags": [
+      "中国航空器材集团",
+      "校招",
+      "秋招",
+      "互联网/AI",
+      "沈阳",
+      "江门",
+      "成都"
+    ],
+    "score": 92,
+    "featured": true,
+    "createdAt": "2026-12-10T10:20:31.000Z"
+  },
+  {
+    "id": "nowcoder-957",
+    "title": "小马智行 — 人才专项 今日收录",
+    "summary": "自动驾驶头部企业，薪资竞争力强，无人驾驶出行项目资源丰富。。招聘批次：人才专项 今日收录。工作地点：广州、深圳、北京、上海。招聘岗位：后端开发、前端开发、数据、人工智能/算法、交互/设计。",
+    "url": "https://ponyai.jobs.feishu.cn/ponycampus/",
+    "source": "牛客网",
+    "sourceHandle": "@nowcoder",
+    "channel": "campus",
+    "category": "auto_ic",
+    "location": "广州、深圳、北京、上海",
+    "deadline": "2027/01/09",
+    "tags": [
+      "小马智行",
+      "校招",
+      "车企/IC",
+      "广州",
+      "深圳",
+      "北京",
+      "汽车制造",
+      "人工智能"
+    ],
+    "score": 88,
+    "featured": true,
+    "createdAt": "2026-12-10T06:16:41.000Z"
+  },
+  {
+    "id": "nowcoder-248759",
+    "title": "睿联 — 27届秋招 今日收录",
+    "summary": "家用安防出海品牌，薪酬绩效清晰，摄像头产品研发与海外渠道充足。。招聘批次：27届秋招 今日收录。工作地点：武汉、深圳、东莞。招聘岗位：后端开发、前端开发、测试、数据、人工智能/算法等。",
+    "url": "https://hr.reolink.com.cn/social-recruitment/reo/136005/#/jobs",
+    "source": "牛客网",
+    "sourceHandle": "@nowcoder",
+    "channel": "campus",
+    "category": "other",
+    "location": "武汉、深圳、东莞",
+    "deadline": "2027/01/09",
+    "tags": [
+      "睿联",
+      "校招",
+      "秋招",
+      "武汉",
+      "深圳",
+      "东莞"
+    ],
+    "score": 94,
+    "featured": true,
+    "createdAt": "2026-12-10T06:15:12.000Z"
+  },
+  {
+    "id": "nowcoder-31779",
+    "title": "东汇精密 — 27届秋招 今日收录",
+    "summary": "精密机电制造企业，薪酬规范，精密零部件加工与检测项目稳定。。招聘批次：27届秋招 今日收录。工作地点：深圳、贵阳、西安、北京。招聘岗位：后端开发、测试、机械、化工、电气/自动化等。",
+    "url": "https://mp.weixin.qq.com/s/ZG7A1qs9JSMVs7HzGZjq6Q",
+    "source": "牛客网",
+    "sourceHandle": "@nowcoder",
+    "channel": "campus",
+    "category": "other",
+    "location": "深圳、贵阳、西安、北京",
+    "deadline": "2027/01/06",
+    "tags": [
+      "东汇精密",
+      "校招",
+      "秋招",
+      "深圳",
+      "贵阳",
+      "西安"
+    ],
+    "score": 94,
+    "featured": true,
+    "createdAt": "2026-12-10T06:09:35.000Z"
+  },
+  {
+    "id": "nowcoder-28808",
+    "title": "中电科发展规划研究院 — 27届秋招 今日收录",
+    "summary": "电科集团战略研究机构，薪资稳定，电子信息规划咨询项目层次高。。招聘批次：27届秋招 今日收录。工作地点：北京。招聘岗位：运维、通信、技术支持、运营、项目等。",
+    "url": "https://mp.weixin.qq.com/s/fRmMxGim4pzPe0gghQgBBw",
+    "source": "牛客网",
+    "sourceHandle": "@nowcoder",
+    "channel": "campus",
+    "category": "other",
+    "companyType": "institution",
+    "location": "北京",
+    "deadline": "2027/01/07",
+    "tags": [
+      "中电科发展规划研究院",
+      "校招",
+      "秋招",
+      "北京"
+    ],
+    "score": 94,
+    "featured": true,
+    "createdAt": "2026-12-10T06:07:26.000Z"
+  },
+  {
+    "id": "nowcoder-23264",
+    "title": "深圳硅基仿生 — 27届秋招 今日收录",
+    "summary": "医疗器械科创企业，薪酬成长性强，CGM 传感器研发量产项目充足。。招聘批次：27届秋招 今日收录。工作地点：长沙、深圳。招聘岗位：后端开发、测试、运维、人工智能/算法、研发工程师等。",
+    "url": "https://sibionics1.zhiye.com/campus/jobs",
+    "source": "牛客网",
+    "sourceHandle": "@nowcoder",
+    "channel": "campus",
+    "category": "other",
+    "location": "长沙、深圳",
+    "deadline": "2027/01/07",
+    "tags": [
+      "深圳硅基仿生",
+      "校招",
+      "秋招",
+      "长沙",
+      "深圳"
+    ],
+    "score": 91,
+    "featured": true,
+    "createdAt": "2026-12-10T06:05:50.000Z"
+  },
+  {
+    "id": "nowcoder-21756",
+    "title": "中国科学院空天信息创新研究院 — 27届秋招 今日收录",
+    "summary": "国家级空天信息科研机构，薪资稳定，遥感与载荷研制项目层次高。。招聘批次：27届秋招 今日收录。工作地点：苏州、济南、文昌、北京。招聘岗位：运维、研发工程师、硬件工程师、电子/半导体、通信等。",
+    "url": "https://zhaopin.aircas.ac.cn/system/userInfo/positionSearchByCondition?pageIndex=1&queryKey=&park=&employType=",
+    "source": "牛客网",
+    "sourceHandle": "@nowcoder",
+    "channel": "campus",
+    "category": "other",
+    "companyType": "institution",
+    "location": "苏州、济南、文昌、北京",
+    "deadline": "2027/01/07",
+    "tags": [
+      "中国科学院空天信息创新研究院",
+      "校招",
+      "秋招",
+      "苏州",
+      "济南",
+      "文昌"
+    ],
+    "score": 93,
+    "featured": true,
+    "createdAt": "2026-12-10T06:03:36.000Z"
+  },
+  {
+    "id": "nowcoder-4433",
+    "title": "舜宇集团 — 27届秋招 今日收录",
+    "summary": "全球光学光电龙头，车载镜头市占率第一，技术体系成熟，职业平台规模大空间广。招聘批次：27届秋招 今日收录。工作地点：杭州、中山、西安。招聘岗位：后端开发、测试、数据、人工智能/算法、研发工程师等。",
+    "url": "https://app.mokahr.com/campus-recruitment/sunnyoptical/45602?sourceToken=9166fe6b2361af02d089402345e9b05e#/jobs",
+    "source": "牛客网",
+    "sourceHandle": "@nowcoder",
+    "channel": "campus",
+    "category": "auto_ic",
+    "location": "杭州、中山、西安",
+    "deadline": "2027/01/08",
+    "tags": [
+      "舜宇集团",
+      "校招",
+      "秋招",
+      "车企/IC",
+      "杭州",
+      "中山",
+      "西安",
+      "通信电子"
+    ],
+    "score": 95,
+    "featured": true,
+    "createdAt": "2026-12-10T05:59:40.000Z"
+  },
+  {
     "id": "nowcoder-25287",
     "title": "腾娱互动 — 27届校招",
     "summary": "头部互联网游戏研发发行企业，精品手游研发能力强，产品运营体系成熟，用户市场基础稳。招聘批次：27届校招。工作地点：武汉、深圳、成都、上海。招聘岗位：后端开发、客户端开发、测试、运营、游戏策划。",
@@ -277,7 +466,7 @@
       "哈尔滨",
       "企业服务"
     ],
-    "score": 89,
+    "score": 84,
     "featured": true,
     "createdAt": "2026-12-02T07:02:40.000Z"
   },
@@ -681,8 +870,30 @@
       "硬件",
       "数据服务"
     ],
-    "score": 81,
-    "featured": true,
+    "score": 76,
+    "featured": false,
     "createdAt": "2026-11-25T06:08:32.000Z"
+  },
+  {
+    "id": "nowcoder-30077",
+    "title": "北京乐信圣文科技有限责任公司 — 网申：已结束",
+    "summary": "招聘批次：网申：已结束。工作地点：杭州、北京。",
+    "url": "https://learnings.jobs.feishu.cn/948023/m/?spread=AFPZNSF",
+    "source": "牛客网",
+    "sourceHandle": "@nowcoder",
+    "channel": "campus",
+    "category": "internet",
+    "location": "杭州、北京",
+    "deadline": "2026/10/17",
+    "tags": [
+      "北京乐信圣文科技有限责任公司",
+      "校招",
+      "互联网/AI",
+      "杭州",
+      "北京"
+    ],
+    "score": 64,
+    "featured": false,
+    "createdAt": "2026-10-17T19:00:28.000Z"
   }
 ]
