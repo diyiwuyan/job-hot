@@ -324,7 +324,7 @@
       "江门",
       "成都"
     ],
-    "score": 92,
+    "score": 87,
     "featured": true,
     "createdAt": "2026-12-10T10:20:31.000Z"
   },
@@ -1199,5 +1199,62 @@
     "score": 64,
     "featured": false,
     "createdAt": "2026-10-17T19:00:28.000Z"
+  },
+  {
+    "id": "nowcoder-32020",
+    "title": "27届网申信息 — 网申：已结束",
+    "summary": "招聘批次：网申：已结束。",
+    "url": "https://campus.sma-wiki.cn/campus/campus_recruit.html?channel=school_schedule",
+    "source": "牛客网",
+    "sourceHandle": "@nowcoder",
+    "channel": "campus",
+    "category": "other",
+    "deadline": "2026/08/30",
+    "tags": [
+      "27届网申信息",
+      "校招",
+      "秋招"
+    ],
+    "score": 63,
+    "featured": false,
+    "createdAt": "2026-08-30T19:00:35.000Z"
+  },
+  {
+    "id": "nowcoder-32099",
+    "title": "27届网申助手 — 网申：已结束",
+    "summary": "招聘批次：网申：已结束。",
+    "url": "https://www.nowcoder.com/my/resume-plugin-intro?channel=school_schedule",
+    "source": "牛客网",
+    "sourceHandle": "@nowcoder",
+    "channel": "campus",
+    "category": "other",
+    "deadline": "2026/08/30",
+    "tags": [
+      "27届网申助手",
+      "校招",
+      "秋招"
+    ],
+    "score": 61,
+    "featured": false,
+    "createdAt": "2026-08-30T19:00:35.000Z"
+  },
+  {
+    "id": "nowcoder-29073",
+    "title": "27届实习简历 — 网申：已结束",
+    "summary": "招聘批次：网申：已结束。",
+    "url": "https://campus.sma-wiki.cn/campus/campus_recruit.html?channel=school_schedule",
+    "source": "牛客网",
+    "sourceHandle": "@nowcoder",
+    "channel": "campus",
+    "category": "other",
+    "deadline": "2026/08/30",
+    "tags": [
+      "27届实习简历",
+      "校招",
+      "秋招"
+    ],
+    "score": 62,
+    "featured": false,
+    "createdAt": "2026-08-30T19:00:27.000Z"
   }
 ]
