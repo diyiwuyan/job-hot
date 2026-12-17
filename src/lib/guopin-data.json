@@ -8532,7 +8532,7 @@
       "科学研究和技术服务业",
       "贵阳"
     ],
-    "score": 87,
+    "score": 82,
     "featured": true,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
@@ -8556,7 +8556,7 @@
       "医药制造业",
       "北京"
     ],
-    "score": 86,
+    "score": 81,
     "featured": true,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
@@ -8579,7 +8579,7 @@
       "有色金属矿采选业",
       "铜陵"
     ],
-    "score": 86,
+    "score": 81,
     "featured": true,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
@@ -8603,7 +8603,7 @@
       "医药制造业",
       "北京"
     ],
-    "score": 85,
+    "score": 80,
     "featured": true,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
@@ -8627,7 +8627,7 @@
       "建筑业",
       "沈阳"
     ],
-    "score": 85,
+    "score": 80,
     "featured": true,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
@@ -8651,8 +8651,8 @@
       "建筑业",
       "北京"
     ],
-    "score": 84,
-    "featured": true,
+    "score": 79,
+    "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -8675,8 +8675,8 @@
       "医药制造业",
       "武汉市"
     ],
-    "score": 84,
-    "featured": true,
+    "score": 79,
+    "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -8699,8 +8699,8 @@
       "电力、热力、燃气及水生产和供应业",
       "杭州"
     ],
-    "score": 84,
-    "featured": true,
+    "score": 79,
+    "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -8725,8 +8725,8 @@
       "广州",
       "深圳"
     ],
-    "score": 84,
-    "featured": true,
+    "score": 79,
+    "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -8749,8 +8749,8 @@
       "其他制造业",
       "太原"
     ],
-    "score": 84,
-    "featured": true,
+    "score": 79,
+    "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -8772,8 +8772,8 @@
       "水上运输业",
       "几内亚"
     ],
-    "score": 84,
-    "featured": true,
+    "score": 79,
+    "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -8795,8 +8795,8 @@
       "水上运输业",
       "几内亚"
     ],
-    "score": 84,
-    "featured": true,
+    "score": 79,
+    "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -8819,8 +8819,8 @@
       "电气机械和器材制造业",
       "杭州"
     ],
-    "score": 83,
-    "featured": true,
+    "score": 78,
+    "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -8842,8 +8842,8 @@
       "建筑安装业",
       "昆明"
     ],
-    "score": 83,
-    "featured": true,
+    "score": 78,
+    "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -8866,8 +8866,8 @@
       "建筑业",
       "北京"
     ],
-    "score": 83,
-    "featured": true,
+    "score": 78,
+    "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -8890,8 +8890,8 @@
       "电力、热力、燃气及水生产和供应业",
       "长春"
     ],
-    "score": 83,
-    "featured": true,
+    "score": 78,
+    "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -8914,8 +8914,8 @@
       "软件和信息技术服务业",
       "上海"
     ],
-    "score": 82,
-    "featured": true,
+    "score": 77,
+    "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -8937,8 +8937,8 @@
       "水上运输业",
       "上海"
     ],
-    "score": 82,
-    "featured": true,
+    "score": 77,
+    "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -8960,8 +8960,8 @@
       "水上运输业",
       "舟山"
     ],
-    "score": 82,
-    "featured": true,
+    "score": 77,
+    "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -8983,8 +8983,8 @@
       "水上运输业",
       "几内亚"
     ],
-    "score": 82,
-    "featured": true,
+    "score": 77,
+    "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -9006,8 +9006,8 @@
       "土木工程建筑业",
       "天津"
     ],
-    "score": 81,
-    "featured": true,
+    "score": 76,
+    "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -9030,8 +9030,8 @@
       "电力、热力生产和供应业",
       "南宁"
     ],
-    "score": 81,
-    "featured": true,
+    "score": 76,
+    "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -9053,8 +9053,8 @@
       "水上运输业",
       "武汉"
     ],
-    "score": 81,
-    "featured": true,
+    "score": 76,
+    "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -9076,8 +9076,8 @@
       "建筑业",
       "北京"
     ],
-    "score": 80,
-    "featured": true,
+    "score": 75,
+    "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -9100,8 +9100,8 @@
       "专用设备制造业",
       "自贡"
     ],
-    "score": 80,
-    "featured": true,
+    "score": 75,
+    "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -9124,8 +9124,8 @@
       "电力、热力、燃气及水生产和供应业",
       "云南"
     ],
-    "score": 80,
-    "featured": true,
+    "score": 75,
+    "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -9147,8 +9147,8 @@
       "土木工程建筑业",
       "天津"
     ],
-    "score": 80,
-    "featured": true,
+    "score": 75,
+    "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -9171,8 +9171,8 @@
       "电力、热力、燃气及水生产和供应业",
       "长春"
     ],
-    "score": 80,
-    "featured": true,
+    "score": 75,
+    "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -9194,8 +9194,8 @@
       "水上运输业",
       "上海"
     ],
-    "score": 80,
-    "featured": true,
+    "score": 75,
+    "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -9217,8 +9217,8 @@
       "水上运输业",
       "几内亚"
     ],
-    "score": 80,
-    "featured": true,
+    "score": 75,
+    "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -9240,8 +9240,8 @@
       "水上运输业",
       "上海"
     ],
-    "score": 80,
-    "featured": true,
+    "score": 75,
+    "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -9263,7 +9263,7 @@
       "土木工程建筑业",
       "海口"
     ],
-    "score": 79,
+    "score": 74,
     "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
@@ -9289,7 +9289,7 @@
       "山东",
       "江苏"
     ],
-    "score": 76,
+    "score": 71,
     "featured": false,
     "createdAt": "2026-12-09T00:00:00.000Z"
   },
@@ -19248,30 +19248,6 @@
     "createdAt": "2026-12-02T00:00:00.000Z"
   },
   {
-    "id": "guopin-229644598429880313",
-    "title": "华润电力控股有限公司 — 资金管理岗HZEXB/管理培训生",
-    "summary": "企业性质：国企。行业：电力、热力生产和供应业。工作地点：宜昌。薪资面议。学历：硕士。规模：10000-30000人。",
-    "url": "https://www.iguopin.com/job/detail?id=229644598429880313",
-    "source": "国聘",
-    "sourceHandle": "@guopin",
-    "channel": "campus",
-    "category": "auto_ic",
-    "companyType": "state",
-    "location": "宜昌",
-    "deadline": "2027/01/02",
-    "tags": [
-      "华润电力控股有限公司",
-      "校招",
-      "国企",
-      "车企/IC",
-      "电力、热力生产和供应业",
-      "宜昌"
-    ],
-    "score": 84,
-    "featured": true,
-    "createdAt": "2026-12-02T00:00:00.000Z"
-  },
-  {
     "id": "guopin-229619799691366411",
     "title": "运达能源科技集团股份有限公司 — 理工科管培生",
     "summary": "企业性质：国企。行业：电气机械和器材制造业。工作地点：杭州-西湖区。薪资：13000-18000元/月。学历：硕士。规模：2000-5000人。",
@@ -19439,23 +19415,24 @@
     "createdAt": "2026-12-02T00:00:00.000Z"
   },
   {
-    "id": "guopin-229670800632844299",
-    "title": "中国牧工商集团有限公司 — 出口业务岗",
-    "summary": "企业性质：国企。行业：农、林、牧、渔业。工作地点：北京-丰台区。薪资：10000-12000元/月。学历：硕士。规模：10000-30000人。",
-    "url": "https://www.iguopin.com/job/detail?id=229670800632844299",
+    "id": "guopin-229644598429880313",
+    "title": "华润电力控股有限公司 — 资金管理岗HZEXB/管理培训生",
+    "summary": "企业性质：国企。行业：电力、热力生产和供应业。工作地点：宜昌。薪资面议。学历：硕士。规模：10000-30000人。",
+    "url": "https://www.iguopin.com/job/detail?id=229644598429880313",
     "source": "国聘",
     "sourceHandle": "@guopin",
     "channel": "campus",
-    "category": "other",
+    "category": "auto_ic",
     "companyType": "state",
-    "location": "北京-丰台区",
-    "deadline": "2027/02/28",
+    "location": "宜昌",
+    "deadline": "2027/01/02",
     "tags": [
-      "中国牧工商集团有限公司",
+      "华润电力控股有限公司",
       "校招",
       "国企",
-      "农、林、牧、渔业",
-      "北京"
+      "车企/IC",
+      "电力、热力生产和供应业",
+      "宜昌"
     ],
     "score": 79,
     "featured": false,
@@ -20164,6 +20141,29 @@
       "上海"
     ],
     "score": 75,
+    "featured": false,
+    "createdAt": "2026-12-02T00:00:00.000Z"
+  },
+  {
+    "id": "guopin-229670800632844299",
+    "title": "中国牧工商集团有限公司 — 出口业务岗",
+    "summary": "企业性质：国企。行业：农、林、牧、渔业。工作地点：北京-丰台区。薪资：10000-12000元/月。学历：硕士。规模：10000-30000人。",
+    "url": "https://www.iguopin.com/job/detail?id=229670800632844299",
+    "source": "国聘",
+    "sourceHandle": "@guopin",
+    "channel": "campus",
+    "category": "other",
+    "companyType": "state",
+    "location": "北京-丰台区",
+    "deadline": "2027/02/28",
+    "tags": [
+      "中国牧工商集团有限公司",
+      "校招",
+      "国企",
+      "农、林、牧、渔业",
+      "北京"
+    ],
+    "score": 74,
     "featured": false,
     "createdAt": "2026-12-02T00:00:00.000Z"
   },
@@ -208034,29 +208034,6 @@
     "createdAt": "2026-09-18T00:00:00.000Z"
   },
   {
-    "id": "guopin-218793796794581268",
-    "title": "中远海投（厦门）供应链发展有限公司 — 市场营销部  单证专员",
-    "summary": "企业性质：国企。行业：租赁和商务服务业。工作地点：厦门-海沧区。薪资：5000-7000元/月。学历：本科。规模：50人以下。",
-    "url": "https://www.iguopin.com/job/detail?id=218793796794581268",
-    "source": "国聘",
-    "sourceHandle": "@guopin",
-    "channel": "campus",
-    "category": "other",
-    "companyType": "state",
-    "location": "厦门-海沧区",
-    "deadline": "2026/12/17",
-    "tags": [
-      "中远海投（厦门）供应链发展有限公司",
-      "校招",
-      "国企",
-      "租赁和商务服务业",
-      "厦门"
-    ],
-    "score": 86,
-    "featured": true,
-    "createdAt": "2026-09-18T00:00:00.000Z"
-  },
-  {
     "id": "guopin-218760307558842642",
     "title": "中国国检测试控股集团陕西有限公司 — 校准工程师",
     "summary": "企业性质：国企。行业：专业技术服务业。工作地点：西安-长安区。薪资：5000-10000元/月。学历：硕士。规模：100-300人。",
@@ -214152,30 +214129,6 @@
     "createdAt": "2026-09-18T00:00:00.000Z"
   },
   {
-    "id": "guopin-218825943400055063",
-    "title": "上海中远海运重工有限公司 — 技能操作岗（2027届校招）",
-    "summary": "企业性质：国企。行业：制造业。工作地点：上海。薪资面议。学历：大专。规模：2000-5000人。",
-    "url": "https://www.iguopin.com/job/detail?id=218825943400055063",
-    "source": "国聘",
-    "sourceHandle": "@guopin",
-    "channel": "campus",
-    "category": "auto_ic",
-    "companyType": "state",
-    "location": "上海",
-    "deadline": "2026/12/17",
-    "tags": [
-      "上海中远海运重工有限公司",
-      "校招",
-      "国企",
-      "车企/IC",
-      "制造业",
-      "上海"
-    ],
-    "score": 81,
-    "featured": true,
-    "createdAt": "2026-09-18T00:00:00.000Z"
-  },
-  {
     "id": "guopin-218791924524384532",
     "title": "青岛中远海运物流有限公司 — 班轮部外勤代理中心外勤专员",
     "summary": "企业性质：国企。行业：多式联运和运输代理业。工作地点：青岛。薪资：8000-10000元/月。学历：本科。规模：1000-2000人。",
@@ -216428,6 +216381,29 @@
     "createdAt": "2026-09-18T00:00:00.000Z"
   },
   {
+    "id": "guopin-218793796794581268",
+    "title": "中远海投（厦门）供应链发展有限公司 — 市场营销部  单证专员",
+    "summary": "企业性质：国企。行业：租赁和商务服务业。工作地点：厦门-海沧区。薪资：5000-7000元/月。学历：本科。规模：50人以下。",
+    "url": "https://www.iguopin.com/job/detail?id=218793796794581268",
+    "source": "国聘",
+    "sourceHandle": "@guopin",
+    "channel": "campus",
+    "category": "other",
+    "companyType": "state",
+    "location": "厦门-海沧区",
+    "deadline": "2027/03/31",
+    "tags": [
+      "中远海投（厦门）供应链发展有限公司",
+      "校招",
+      "国企",
+      "租赁和商务服务业",
+      "厦门"
+    ],
+    "score": 71,
+    "featured": false,
+    "createdAt": "2026-09-18T00:00:00.000Z"
+  },
+  {
     "id": "guopin-218751133676470591",
     "title": "国投生物制造创新研究院有限公司 — 研究员/工程师",
     "summary": "企业性质：国企。行业：研究和试验发展。工作地点：北京-西城区、天津-东丽区。薪资面议。学历：博士。规模：不公开。",
@@ -217583,6 +217559,30 @@
       "深圳"
     ],
     "score": 67,
+    "featured": false,
+    "createdAt": "2026-09-18T00:00:00.000Z"
+  },
+  {
+    "id": "guopin-218825943400055063",
+    "title": "上海中远海运重工有限公司 — 技能操作岗（2027届校招）",
+    "summary": "企业性质：国企。行业：制造业。工作地点：上海。薪资面议。学历：大专。规模：2000-5000人。",
+    "url": "https://www.iguopin.com/job/detail?id=218825943400055063",
+    "source": "国聘",
+    "sourceHandle": "@guopin",
+    "channel": "campus",
+    "category": "auto_ic",
+    "companyType": "state",
+    "location": "上海",
+    "deadline": "2027/09/01",
+    "tags": [
+      "上海中远海运重工有限公司",
+      "校招",
+      "国企",
+      "车企/IC",
+      "制造业",
+      "上海"
+    ],
+    "score": 66,
     "featured": false,
     "createdAt": "2026-09-18T00:00:00.000Z"
   },
