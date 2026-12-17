@@ -9021,7 +9021,7 @@
       "北京",
       "济南"
     ],
-    "score": 87,
+    "score": 82,
     "featured": true,
     "createdAt": "2026-12-09T16:31:26.000Z"
   },
@@ -9047,8 +9047,8 @@
       "济南",
       "成都"
     ],
-    "score": 82,
-    "featured": true,
+    "score": 77,
+    "featured": false,
     "createdAt": "2026-12-09T16:14:10.000Z"
   },
   {
@@ -9071,7 +9071,7 @@
       "专用设备制造业",
       "洛阳"
     ],
-    "score": 87,
+    "score": 82,
     "featured": true,
     "createdAt": "2026-12-09T16:03:02.000Z"
   },
@@ -9095,7 +9095,7 @@
       "汽车制造业",
       "北京"
     ],
-    "score": 85,
+    "score": 80,
     "featured": true,
     "createdAt": "2026-12-09T15:57:27.000Z"
   },
@@ -9119,7 +9119,7 @@
       "有色金属冶炼和压延加工业",
       "深圳"
     ],
-    "score": 87,
+    "score": 82,
     "featured": true,
     "createdAt": "2026-12-09T13:36:28.000Z"
   },
@@ -9142,8 +9142,8 @@
       "交通运输、仓储和邮政业",
       "广州"
     ],
-    "score": 82,
-    "featured": true,
+    "score": 77,
+    "featured": false,
     "createdAt": "2026-12-09T12:43:05.000Z"
   },
   {
@@ -9165,8 +9165,8 @@
       "交通运输、仓储和邮政业",
       "青岛"
     ],
-    "score": 81,
-    "featured": true,
+    "score": 76,
+    "featured": false,
     "createdAt": "2026-12-09T12:37:56.000Z"
   },
   {
@@ -9188,8 +9188,8 @@
       "交通运输、仓储和邮政业",
       "广州"
     ],
-    "score": 84,
-    "featured": true,
+    "score": 79,
+    "featured": false,
     "createdAt": "2026-12-09T12:28:06.000Z"
   },
   {
@@ -9211,8 +9211,8 @@
       "交通运输、仓储和邮政业",
       "大连"
     ],
-    "score": 84,
-    "featured": true,
+    "score": 79,
+    "featured": false,
     "createdAt": "2026-12-09T12:23:38.000Z"
   },
   {
@@ -9234,8 +9234,8 @@
       "交通运输、仓储和邮政业",
       "上海"
     ],
-    "score": 84,
-    "featured": true,
+    "score": 79,
+    "featured": false,
     "createdAt": "2026-12-09T12:18:53.000Z"
   },
   {
@@ -9257,8 +9257,8 @@
       "交通运输、仓储和邮政业",
       "宁波"
     ],
-    "score": 81,
-    "featured": true,
+    "score": 76,
+    "featured": false,
     "createdAt": "2026-12-09T12:14:15.000Z"
   },
   {
@@ -9280,8 +9280,8 @@
       "交通运输、仓储和邮政业",
       "宁波"
     ],
-    "score": 84,
-    "featured": true,
+    "score": 79,
+    "featured": false,
     "createdAt": "2026-12-09T12:08:37.000Z"
   },
   {
@@ -9303,8 +9303,8 @@
       "交通运输、仓储和邮政业",
       "上海"
     ],
-    "score": 80,
-    "featured": true,
+    "score": 75,
+    "featured": false,
     "createdAt": "2026-12-09T12:03:41.000Z"
   },
   {
@@ -9327,8 +9327,8 @@
       "科技推广和应用服务业",
       "上海"
     ],
-    "score": 83,
-    "featured": true,
+    "score": 78,
+    "featured": false,
     "createdAt": "2026-12-09T12:00:00.000Z"
   },
   {
@@ -9351,8 +9351,8 @@
       "科技推广和应用服务业",
       "上海"
     ],
-    "score": 82,
-    "featured": true,
+    "score": 77,
+    "featured": false,
     "createdAt": "2026-12-09T12:00:00.000Z"
   },
   {
@@ -9375,7 +9375,7 @@
       "信息传输、软件和信息技术服务业",
       "北京"
     ],
-    "score": 85,
+    "score": 80,
     "featured": true,
     "createdAt": "2026-12-09T11:56:37.000Z"
   },
@@ -9399,8 +9399,8 @@
       "信息传输、软件和信息技术服务业",
       "北京"
     ],
-    "score": 84,
-    "featured": true,
+    "score": 79,
+    "featured": false,
     "createdAt": "2026-12-09T11:53:30.000Z"
   },
   {
@@ -9422,8 +9422,8 @@
       "交通运输、仓储和邮政业",
       "上海"
     ],
-    "score": 83,
-    "featured": true,
+    "score": 78,
+    "featured": false,
     "createdAt": "2026-12-09T11:35:44.000Z"
   },
   {
@@ -9445,8 +9445,8 @@
       "交通运输、仓储和邮政业",
       "上海"
     ],
-    "score": 83,
-    "featured": true,
+    "score": 78,
+    "featured": false,
     "createdAt": "2026-12-09T11:31:06.000Z"
   },
   {
@@ -9469,8 +9469,8 @@
       "信息传输、软件和信息技术服务业",
       "北京"
     ],
-    "score": 83,
-    "featured": true,
+    "score": 78,
+    "featured": false,
     "createdAt": "2026-12-09T11:23:48.000Z"
   },
   {
@@ -9493,8 +9493,8 @@
       "交通运输、仓储和邮政业",
       "上海"
     ],
-    "score": 84,
-    "featured": true,
+    "score": 79,
+    "featured": false,
     "createdAt": "2026-12-09T11:23:33.000Z"
   },
   {
@@ -9517,7 +9517,7 @@
       "信息传输、软件和信息技术服务业",
       "北京"
     ],
-    "score": 85,
+    "score": 80,
     "featured": true,
     "createdAt": "2026-12-09T11:18:16.000Z"
   },
@@ -9540,8 +9540,8 @@
       "交通运输、仓储和邮政业",
       "天津"
     ],
-    "score": 81,
-    "featured": true,
+    "score": 76,
+    "featured": false,
     "createdAt": "2026-12-09T11:02:20.000Z"
   },
   {
@@ -9564,8 +9564,8 @@
       "专用设备制造业",
       "成都"
     ],
-    "score": 82,
-    "featured": true,
+    "score": 77,
+    "featured": false,
     "createdAt": "2026-12-09T10:56:05.000Z"
   },
   {
@@ -9587,8 +9587,8 @@
       "交通运输、仓储和邮政业",
       "广州"
     ],
-    "score": 84,
-    "featured": true,
+    "score": 79,
+    "featured": false,
     "createdAt": "2026-12-09T10:54:53.000Z"
   },
   {
@@ -9611,8 +9611,8 @@
       "专用设备制造业",
       "自贡"
     ],
-    "score": 84,
-    "featured": true,
+    "score": 79,
+    "featured": false,
     "createdAt": "2026-12-09T10:54:06.000Z"
   },
   {
@@ -9635,8 +9635,8 @@
       "专用设备制造业",
       "成都"
     ],
-    "score": 81,
-    "featured": true,
+    "score": 76,
+    "featured": false,
     "createdAt": "2026-12-09T10:53:10.000Z"
   },
   {
