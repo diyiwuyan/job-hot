@@ -17,7 +17,7 @@
       "金融",
       "杭州"
     ],
-    "score": 95,
+    "score": 90,
     "featured": true,
     "createdAt": "2026-12-18T14:27:14.000Z"
   },
@@ -66,7 +66,7 @@
       "深圳",
       "珠海"
     ],
-    "score": 94,
+    "score": 89,
     "featured": true,
     "createdAt": "2026-12-18T14:08:22.000Z"
   },
@@ -113,7 +113,7 @@
       "成都",
       "物流运输"
     ],
-    "score": 91,
+    "score": 86,
     "featured": true,
     "createdAt": "2026-12-18T14:05:34.000Z"
   },
@@ -202,7 +202,7 @@
       "南宁",
       "柳州"
     ],
-    "score": 95,
+    "score": 90,
     "featured": true,
     "createdAt": "2026-12-18T13:55:14.000Z"
   },
@@ -225,7 +225,7 @@
       "厦门",
       "深圳"
     ],
-    "score": 88,
+    "score": 83,
     "featured": true,
     "createdAt": "2026-12-18T13:53:07.000Z"
   },
@@ -248,7 +248,7 @@
       "保定",
       "呼和浩特"
     ],
-    "score": 91,
+    "score": 86,
     "featured": true,
     "createdAt": "2026-12-18T13:51:59.000Z"
   },
@@ -296,7 +296,7 @@
       "金融",
       "北京"
     ],
-    "score": 91,
+    "score": 86,
     "featured": true,
     "createdAt": "2026-12-18T13:46:11.000Z"
   },
@@ -319,7 +319,7 @@
       "车企/IC",
       "三明"
     ],
-    "score": 91,
+    "score": 86,
     "featured": true,
     "createdAt": "2026-12-18T13:42:35.000Z"
   },
@@ -340,7 +340,7 @@
       "秋招",
       "广州"
     ],
-    "score": 92,
+    "score": 87,
     "featured": true,
     "createdAt": "2026-12-18T13:42:17.000Z"
   },
@@ -364,7 +364,7 @@
       "武汉",
       "能源"
     ],
-    "score": 94,
+    "score": 89,
     "featured": true,
     "createdAt": "2026-12-18T13:39:39.000Z"
   },
@@ -388,7 +388,7 @@
       "成都",
       "西安"
     ],
-    "score": 91,
+    "score": 86,
     "featured": true,
     "createdAt": "2026-12-18T13:35:07.000Z"
   },
@@ -412,7 +412,7 @@
       "无锡",
       "杭州"
     ],
-    "score": 91,
+    "score": 86,
     "featured": true,
     "createdAt": "2026-12-18T13:24:24.000Z"
   },
@@ -458,8 +458,8 @@
       "互联网/AI",
       "成都"
     ],
-    "score": 83,
-    "featured": true,
+    "score": 78,
+    "featured": false,
     "createdAt": "2026-12-11T13:57:31.000Z"
   },
   {
