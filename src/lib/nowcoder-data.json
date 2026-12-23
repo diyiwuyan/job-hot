@@ -1,5 +1,56 @@
 [
   {
+    "id": "nowcoder-33102",
+    "title": "28届实习简历 — 网申：未开始",
+    "summary": "招聘批次：网申：未开始。",
+    "url": "https://www.nowcoder.com/enterprise/33102",
+    "source": "牛客网",
+    "sourceHandle": "@nowcoder",
+    "channel": "campus",
+    "category": "other",
+    "tags": [
+      "28届实习简历",
+      "校招"
+    ],
+    "score": 83,
+    "featured": true,
+    "createdAt": "2026-12-23T08:40:19.000Z"
+  },
+  {
+    "id": "nowcoder-33101",
+    "title": "28届实习交流 — 网申：未开始",
+    "summary": "招聘批次：网申：未开始。",
+    "url": "https://www.nowcoder.com/enterprise/33101",
+    "source": "牛客网",
+    "sourceHandle": "@nowcoder",
+    "channel": "campus",
+    "category": "other",
+    "tags": [
+      "28届实习交流",
+      "校招"
+    ],
+    "score": 81,
+    "featured": true,
+    "createdAt": "2026-12-23T08:39:03.000Z"
+  },
+  {
+    "id": "nowcoder-33100",
+    "title": "大厂薪资爆料 — 网申：未开始",
+    "summary": "招聘批次：网申：未开始。",
+    "url": "https://www.nowcoder.com/enterprise/33100",
+    "source": "牛客网",
+    "sourceHandle": "@nowcoder",
+    "channel": "campus",
+    "category": "other",
+    "tags": [
+      "大厂薪资爆料",
+      "校招"
+    ],
+    "score": 82,
+    "featured": true,
+    "createdAt": "2026-12-23T08:37:35.000Z"
+  },
+  {
     "id": "nowcoder-30979",
     "title": "杭州市实业投资集团有限公司 — 27届秋招",
     "summary": "市属国有投资集团，薪资稳定福利完善，产业投资与园区运营项目充足。。招聘批次：27届秋招。工作地点：杭州。招聘岗位：后端开发、前端开发、客户端开发、测试、数据等。",
