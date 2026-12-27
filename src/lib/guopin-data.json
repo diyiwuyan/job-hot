@@ -12289,7 +12289,7 @@
       "批发业",
       "喀什"
     ],
-    "score": 87,
+    "score": 82,
     "featured": true,
     "createdAt": "2026-12-18T18:48:04.000Z"
   },
@@ -12313,8 +12313,8 @@
       "医药制造业",
       "上海"
     ],
-    "score": 81,
-    "featured": true,
+    "score": 76,
+    "featured": false,
     "createdAt": "2026-12-18T17:00:58.000Z"
   },
   {
@@ -12337,8 +12337,8 @@
       "制造业",
       "上海"
     ],
-    "score": 82,
-    "featured": true,
+    "score": 77,
+    "featured": false,
     "createdAt": "2026-12-18T16:14:06.000Z"
   },
   {
@@ -19824,29 +19824,6 @@
     "createdAt": "2026-12-12T00:00:00.000Z"
   },
   {
-    "id": "guopin-231081229322028303",
-    "title": "苏州中材建设有限公司 — 人事专员（驻海外）",
-    "summary": "企业性质：国企。行业：工程施工。工作地点：海外。薪资：14000-21000元/月。学历：本科。规模：500-1000人。",
-    "url": "https://www.iguopin.com/job/detail?id=231081229322028303",
-    "source": "国聘",
-    "sourceHandle": "@guopin",
-    "channel": "campus",
-    "category": "other",
-    "companyType": "state",
-    "location": "海外",
-    "deadline": "2027/07/31",
-    "tags": [
-      "苏州中材建设有限公司",
-      "校招",
-      "国企",
-      "工程施工",
-      "海外"
-    ],
-    "score": 81,
-    "featured": true,
-    "createdAt": "2026-12-12T00:00:00.000Z"
-  },
-  {
     "id": "guopin-231078852158293263",
     "title": "苏州中材建设有限公司 — 工程项目管理岗（驻海外）",
     "summary": "企业性质：国企。行业：工程施工。工作地点：海外。薪资：15000-21000元/月。学历：本科。规模：500-1000人。",
@@ -19913,6 +19890,29 @@
       "海外"
     ],
     "score": 78,
+    "featured": false,
+    "createdAt": "2026-12-12T00:00:00.000Z"
+  },
+  {
+    "id": "guopin-231081229322028303",
+    "title": "苏州中材建设有限公司 — 人事专员（驻海外）",
+    "summary": "企业性质：国企。行业：工程施工。工作地点：海外。薪资：14000-21000元/月。学历：本科。规模：500-1000人。",
+    "url": "https://www.iguopin.com/job/detail?id=231081229322028303",
+    "source": "国聘",
+    "sourceHandle": "@guopin",
+    "channel": "campus",
+    "category": "other",
+    "companyType": "state",
+    "location": "海外",
+    "deadline": "2027/07/31",
+    "tags": [
+      "苏州中材建设有限公司",
+      "校招",
+      "国企",
+      "工程施工",
+      "海外"
+    ],
+    "score": 76,
     "featured": false,
     "createdAt": "2026-12-12T00:00:00.000Z"
   },
@@ -41390,30 +41390,6 @@
     "createdAt": "2026-11-26T00:00:00.000Z"
   },
   {
-    "id": "guopin-228776231439437522",
-    "title": "国家电投集团保险经纪有限公司 — 区域服务岗",
-    "summary": "企业性质：国企。行业：保险业。工作地点：北京-西城区。薪资：6000-8000元/月。学历：硕士。规模：50-100人。",
-    "url": "https://www.iguopin.com/job/detail?id=228776231439437522",
-    "source": "国聘",
-    "sourceHandle": "@guopin",
-    "channel": "campus",
-    "category": "finance",
-    "companyType": "state",
-    "location": "北京-西城区",
-    "deadline": "2027/01/31",
-    "tags": [
-      "国家电投集团保险经纪有限公司",
-      "校招",
-      "国企",
-      "金融",
-      "保险业",
-      "北京"
-    ],
-    "score": 76,
-    "featured": false,
-    "createdAt": "2026-11-26T00:00:00.000Z"
-  },
-  {
     "id": "guopin-228807282492706532",
     "title": "中国城市发展规划设计咨询有限公司 — AI算法研发岗",
     "summary": "企业性质：国企。行业：建筑业。工作地点：北京-西城区。薪资面议。学历：硕士。规模：300-500人。",
@@ -41527,6 +41503,30 @@
       "青岛"
     ],
     "score": 72,
+    "featured": false,
+    "createdAt": "2026-11-26T00:00:00.000Z"
+  },
+  {
+    "id": "guopin-228776231439437522",
+    "title": "国家电投集团保险经纪有限公司 — 区域服务岗",
+    "summary": "企业性质：国企。行业：保险业。工作地点：北京-西城区。薪资：6000-8000元/月。学历：硕士。规模：50-100人。",
+    "url": "https://www.iguopin.com/job/detail?id=228776231439437522",
+    "source": "国聘",
+    "sourceHandle": "@guopin",
+    "channel": "campus",
+    "category": "finance",
+    "companyType": "state",
+    "location": "北京-西城区",
+    "deadline": "2027/01/31",
+    "tags": [
+      "国家电投集团保险经纪有限公司",
+      "校招",
+      "国企",
+      "金融",
+      "保险业",
+      "北京"
+    ],
+    "score": 71,
     "featured": false,
     "createdAt": "2026-11-26T00:00:00.000Z"
   },
