@@ -1,48 +1,26 @@
 [
   {
-    "id": "yjs-amseib",
-    "title": "武汉嘉晨电子技术股份有限公司 宣讲会 — 西北大学",
-    "summary": "城市：西安。时间：2027-10-12(周二)。地点：长安校区就创中心宣讲厅1。学校：西北大学。",
-    "url": "https://my.yingjiesheng.com/xjh-006-287-614.html",
+    "id": "yjs-ltf80v",
+    "title": "湖南遨森电子商务有限责任公司 宣讲会 — 湖南师范大学",
+    "summary": "城市：长沙。时间：2026-12-31(周四)。地点：湖南师范大学 至善楼115教室。学校：湖南师范大学。",
+    "url": "https://my.yingjiesheng.com/xjh-006-340-141.html",
     "source": "应届生求职网",
     "sourceHandle": "@yingjiesheng",
     "channel": "talk",
     "category": "auto_ic",
-    "location": "西安",
-    "deadline": "2027/10/12",
+    "location": "长沙",
+    "deadline": "2026/12/31",
     "tags": [
       "宣讲会",
       "校招",
-      "武汉嘉晨电子技术股份有限公司",
-      "西北大学",
-      "西安",
+      "湖南遨森电子商务有限责任公司",
+      "湖南师范大学",
+      "长沙",
       "车企/IC"
     ],
-    "score": 74,
+    "score": 78,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.292Z"
-  },
-  {
-    "id": "yjs-1k5oet",
-    "title": "临工集团 宣讲会 — 南京工业大学",
-    "summary": "城市：南京。时间：2027-10-17(周日)。地点：厚学103。学校：南京工业大学。",
-    "url": "https://my.yingjiesheng.com/xjh-006-315-571.html",
-    "source": "应届生求职网",
-    "sourceHandle": "@yingjiesheng",
-    "channel": "talk",
-    "category": "other",
-    "location": "南京",
-    "deadline": "2027/10/17",
-    "tags": [
-      "宣讲会",
-      "校招",
-      "临工集团",
-      "南京工业大学",
-      "南京"
-    ],
-    "score": 72,
-    "featured": false,
-    "createdAt": "2026-12-27T09:53:51.292Z"
+    "createdAt": "2026-12-28T02:43:29.519Z"
   },
   {
     "id": "yjs-eloipo",
@@ -64,7 +42,119 @@
     ],
     "score": 77,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.291Z"
+    "createdAt": "2026-12-28T02:43:29.519Z"
+  },
+  {
+    "id": "yjs-505ggo",
+    "title": "（多家企业） 宣讲会 — 河南大学",
+    "summary": "城市：开封。时间：2027-01-08(周五)。地点：金明校区-锥形报告厅。学校：河南大学。",
+    "url": "https://my.yingjiesheng.com/xjh-006-338-000.html",
+    "source": "应届生求职网",
+    "sourceHandle": "@yingjiesheng",
+    "channel": "talk",
+    "category": "other",
+    "location": "开封",
+    "deadline": "2027/01/08",
+    "tags": [
+      "宣讲会",
+      "校招",
+      "（多家企业）",
+      "河南大学",
+      "开封"
+    ],
+    "score": 75,
+    "featured": false,
+    "createdAt": "2026-12-28T02:43:29.519Z"
+  },
+  {
+    "id": "yjs-5w7no8",
+    "title": "苏州熠文汇智文化咨询有限公司 宣讲会 — 空中宣讲会",
+    "summary": "城市：全国。时间：2027-01-05(周二)。学校：空中宣讲会。",
+    "url": "https://my.yingjiesheng.com/xjh-006-340-247.html",
+    "source": "应届生求职网",
+    "sourceHandle": "@yingjiesheng",
+    "channel": "talk",
+    "category": "other",
+    "location": "全国",
+    "deadline": "2027/01/05",
+    "tags": [
+      "宣讲会",
+      "校招",
+      "苏州熠文汇智文化咨询有限公司",
+      "空中宣讲会",
+      "全国"
+    ],
+    "score": 75,
+    "featured": false,
+    "createdAt": "2026-12-28T02:43:29.519Z"
+  },
+  {
+    "id": "yjs-amseib",
+    "title": "武汉嘉晨电子技术股份有限公司 宣讲会 — 西北大学",
+    "summary": "城市：西安。时间：2027-10-12(周二)。地点：长安校区就创中心宣讲厅1。学校：西北大学。",
+    "url": "https://my.yingjiesheng.com/xjh-006-287-614.html",
+    "source": "应届生求职网",
+    "sourceHandle": "@yingjiesheng",
+    "channel": "talk",
+    "category": "auto_ic",
+    "location": "西安",
+    "deadline": "2027/10/12",
+    "tags": [
+      "宣讲会",
+      "校招",
+      "武汉嘉晨电子技术股份有限公司",
+      "西北大学",
+      "西安",
+      "车企/IC"
+    ],
+    "score": 74,
+    "featured": false,
+    "createdAt": "2026-12-28T02:43:29.519Z"
+  },
+  {
+    "id": "yjs-yhtwif",
+    "title": "株洲市教育局 宣讲会 — 湖南科技大学",
+    "summary": "城市：湘潭。时间：2027-01-05(周二)。地点：湖南科技大学 敏行楼C409。学校：湖南科技大学。",
+    "url": "https://my.yingjiesheng.com/xjh-006-340-498.html",
+    "source": "应届生求职网",
+    "sourceHandle": "@yingjiesheng",
+    "channel": "talk",
+    "category": "internet",
+    "location": "湘潭",
+    "deadline": "2027/01/05",
+    "tags": [
+      "宣讲会",
+      "校招",
+      "株洲市教育局",
+      "湖南科技大学",
+      "湘潭",
+      "互联网/AI"
+    ],
+    "score": 74,
+    "featured": false,
+    "createdAt": "2026-12-28T02:43:29.519Z"
+  },
+  {
+    "id": "yjs-1k5oet",
+    "title": "临工集团 宣讲会 — 南京工业大学",
+    "summary": "城市：南京。时间：2027-10-17(周日)。地点：厚学103。学校：南京工业大学。",
+    "url": "https://my.yingjiesheng.com/xjh-006-315-571.html",
+    "source": "应届生求职网",
+    "sourceHandle": "@yingjiesheng",
+    "channel": "talk",
+    "category": "other",
+    "location": "南京",
+    "deadline": "2027/10/17",
+    "tags": [
+      "宣讲会",
+      "校招",
+      "临工集团",
+      "南京工业大学",
+      "南京"
+    ],
+    "score": 72,
+    "featured": false,
+    "createdAt": "2026-12-28T02:43:29.519Z"
   },
   {
     "id": "yjs-iw9mco",
@@ -86,7 +176,7 @@
     ],
     "score": 72,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.291Z"
+    "createdAt": "2026-12-28T02:43:29.519Z"
   },
   {
     "id": "yjs-j11f6h",
@@ -109,7 +199,7 @@
     ],
     "score": 71,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.291Z"
+    "createdAt": "2026-12-28T02:43:29.519Z"
   },
   {
     "id": "yjs-4cj6kh",
@@ -132,7 +222,7 @@
     ],
     "score": 70,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.291Z"
+    "createdAt": "2026-12-28T02:43:29.519Z"
   },
   {
     "id": "yjs-q537c4",
@@ -156,7 +246,29 @@
     ],
     "score": 70,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.291Z"
+    "createdAt": "2026-12-28T02:43:29.519Z"
+  },
+  {
+    "id": "yjs-q3ephh",
+    "title": "福州市鼓楼区星火教育培训中心 宣讲会 — 福州大学",
+    "summary": "城市：福州。时间：2027-01-07(周四)。地点：学生活动中心117教室。学校：福州大学。",
+    "url": "https://my.yingjiesheng.com/xjh-006-340-398.html",
+    "source": "应届生求职网",
+    "sourceHandle": "@yingjiesheng",
+    "channel": "talk",
+    "category": "other",
+    "location": "福州",
+    "deadline": "2027/01/07",
+    "tags": [
+      "宣讲会",
+      "校招",
+      "福州市鼓楼区星火教育培训中心",
+      "福州大学",
+      "福州"
+    ],
+    "score": 70,
+    "featured": false,
+    "createdAt": "2026-12-28T02:43:29.519Z"
   },
   {
     "id": "yjs-cs3os4",
@@ -178,7 +290,7 @@
     ],
     "score": 69,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.291Z"
+    "createdAt": "2026-12-28T02:43:29.519Z"
   },
   {
     "id": "yjs-fp2lct",
@@ -200,7 +312,7 @@
     ],
     "score": 68,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.291Z"
+    "createdAt": "2026-12-28T02:43:29.519Z"
   },
   {
     "id": "yjs-ihkjs5",
@@ -222,7 +334,51 @@
     ],
     "score": 68,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.291Z"
+    "createdAt": "2026-12-28T02:43:29.519Z"
+  },
+  {
+    "id": "yjs-hrg668",
+    "title": "（多家企业） 宣讲会 — 北京城市学院",
+    "summary": "城市：北京。时间：2027-01-09(周六)。地点：顺义校区2号实训楼。学校：北京城市学院。",
+    "url": "https://my.yingjiesheng.com/xjh-006-339-511.html",
+    "source": "应届生求职网",
+    "sourceHandle": "@yingjiesheng",
+    "channel": "talk",
+    "category": "other",
+    "location": "北京",
+    "deadline": "2027/01/09",
+    "tags": [
+      "宣讲会",
+      "校招",
+      "（多家企业）",
+      "北京城市学院",
+      "北京"
+    ],
+    "score": 68,
+    "featured": false,
+    "createdAt": "2026-12-28T02:43:29.519Z"
+  },
+  {
+    "id": "yjs-hrg7h6",
+    "title": "（多家企业） 宣讲会 — 北京城市学院",
+    "summary": "城市：北京。时间：2027-01-08(周五)。地点：顺义校区（一号教学楼4层大厅）。学校：北京城市学院。",
+    "url": "https://my.yingjiesheng.com/xjh-006-339-973.html",
+    "source": "应届生求职网",
+    "sourceHandle": "@yingjiesheng",
+    "channel": "talk",
+    "category": "other",
+    "location": "北京",
+    "deadline": "2027/01/08",
+    "tags": [
+      "宣讲会",
+      "校招",
+      "（多家企业）",
+      "北京城市学院",
+      "北京"
+    ],
+    "score": 68,
+    "featured": false,
+    "createdAt": "2026-12-28T02:43:29.519Z"
   },
   {
     "id": "yjs-ri4r",
@@ -244,7 +400,7 @@
     ],
     "score": 90,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.288Z"
+    "createdAt": "2026-12-28T02:43:29.512Z"
   },
   {
     "id": "yjs-t8mxa0",
@@ -266,7 +422,7 @@
     ],
     "score": 82,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.288Z"
+    "createdAt": "2026-12-28T02:43:29.512Z"
   },
   {
     "id": "yjs-9p6szz",
@@ -288,7 +444,7 @@
     ],
     "score": 82,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.288Z"
+    "createdAt": "2026-12-28T02:43:29.512Z"
   },
   {
     "id": "yjs-jci33v",
@@ -311,7 +467,7 @@
     ],
     "score": 82,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.288Z"
+    "createdAt": "2026-12-28T02:43:29.512Z"
   },
   {
     "id": "yjs-o2x67n",
@@ -333,7 +489,7 @@
     ],
     "score": 82,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.288Z"
+    "createdAt": "2026-12-28T02:43:29.512Z"
   },
   {
     "id": "yjs-v2mxo",
@@ -355,30 +511,29 @@
     ],
     "score": 82,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.288Z"
+    "createdAt": "2026-12-28T02:43:29.512Z"
   },
   {
-    "id": "yjs-7i3hfj",
-    "title": "北京学而思教育科技有限公司 宣讲会 — 中国矿业大学",
-    "summary": "城市：徐州。时间：2026-12-29(周二)。地点：南湖校区博四C302。学校：中国矿业大学。",
-    "url": "https://my.yingjiesheng.com/xjh-006-339-422.html",
+    "id": "yjs-lo4iza",
+    "title": "舟山香橙以航文化创意有限公司成都分公司 宣讲会 — 中国传媒大学",
+    "summary": "城市：北京。时间：2026-12-30(周三)。地点：48教504教室。学校：中国传媒大学。",
+    "url": "https://my.yingjiesheng.com/xjh-006-340-493.html",
     "source": "应届生求职网",
     "sourceHandle": "@yingjiesheng",
     "channel": "talk",
-    "category": "internet",
-    "location": "徐州",
-    "deadline": "2026/12/29",
+    "category": "other",
+    "location": "北京",
+    "deadline": "2026/12/30",
     "tags": [
       "宣讲会",
       "校招",
-      "北京学而思教育科技有限公司",
-      "中国矿业大学",
-      "徐州",
-      "互联网/AI"
+      "舟山香橙以航文化创意有限公司成都分公司",
+      "中国传媒大学",
+      "北京"
     ],
     "score": 82,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.288Z"
+    "createdAt": "2026-12-28T02:43:29.512Z"
   },
   {
     "id": "yjs-pazy4n",
@@ -401,7 +556,7 @@
     ],
     "score": 81,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.288Z"
+    "createdAt": "2026-12-28T02:43:29.512Z"
   },
   {
     "id": "yjs-jq1ree",
@@ -424,7 +579,7 @@
     ],
     "score": 81,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.288Z"
+    "createdAt": "2026-12-28T02:43:29.512Z"
   },
   {
     "id": "yjs-pb3rt5",
@@ -446,29 +601,7 @@
     ],
     "score": 81,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.288Z"
-  },
-  {
-    "id": "yjs-ktybts",
-    "title": "昂立教育 宣讲会 — 苏州大学",
-    "summary": "城市：苏州。时间：2026-12-29(周二)。地点：独墅湖校区（南区）1003幢3401多媒体教室。学校：苏州大学。",
-    "url": "https://my.yingjiesheng.com/xjh-006-340-040.html",
-    "source": "应届生求职网",
-    "sourceHandle": "@yingjiesheng",
-    "channel": "talk",
-    "category": "other",
-    "location": "苏州",
-    "deadline": "2026/12/29",
-    "tags": [
-      "宣讲会",
-      "校招",
-      "昂立教育",
-      "苏州大学",
-      "苏州"
-    ],
-    "score": 81,
-    "featured": true,
-    "createdAt": "2026-12-27T09:53:51.288Z"
+    "createdAt": "2026-12-28T02:43:29.512Z"
   },
   {
     "id": "yjs-i6zw73",
@@ -490,7 +623,7 @@
     ],
     "score": 80,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.288Z"
+    "createdAt": "2026-12-28T02:43:29.512Z"
   },
   {
     "id": "yjs-p9e4mk",
@@ -512,12 +645,12 @@
     ],
     "score": 80,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.288Z"
+    "createdAt": "2026-12-28T02:43:29.512Z"
   },
   {
     "id": "yjs-q80lko",
     "title": "云南新东方教育培训学校有限公司 宣讲会 — 昆明理工大学",
-    "summary": "城市：昆明。时间：2026-12-29(周二)。地点：昆明理工大学 毕业生就业市场104。学校：昆明理工大学。",
+    "summary": "城市：昆明。时间：2026-12-29(周二)。地点：呈贡校区理学楼100\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t(更新)。学校：昆明理工大学。",
     "url": "https://my.yingjiesheng.com/xjh-006-340-396.html",
     "source": "应届生求职网",
     "sourceHandle": "@yingjiesheng",
@@ -534,7 +667,7 @@
     ],
     "score": 80,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.288Z"
+    "createdAt": "2026-12-28T02:43:29.512Z"
   },
   {
     "id": "yjs-pznsh5",
@@ -556,7 +689,7 @@
     ],
     "score": 79,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.288Z"
+    "createdAt": "2026-12-28T02:43:29.512Z"
   },
   {
     "id": "yjs-l2gq6n",
@@ -578,7 +711,7 @@
     ],
     "score": 79,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.288Z"
+    "createdAt": "2026-12-28T02:43:29.512Z"
   },
   {
     "id": "yjs-fsyrj9",
@@ -600,52 +733,7 @@
     ],
     "score": 79,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.288Z"
-  },
-  {
-    "id": "yjs-oujtl9",
-    "title": "广西天天成长文化传播有限公司 宣讲会 — 广西民族大学",
-    "summary": "城市：南宁。时间：2026-12-29(周二)。地点：广西民族大学 相思湖校区大学生活动中心102。学校：广西民族大学。",
-    "url": "https://my.yingjiesheng.com/xjh-006-340-380.html",
-    "source": "应届生求职网",
-    "sourceHandle": "@yingjiesheng",
-    "channel": "talk",
-    "category": "other",
-    "location": "南宁",
-    "deadline": "2026/12/29",
-    "tags": [
-      "宣讲会",
-      "校招",
-      "广西天天成长文化传播有限公司",
-      "广西民族大学",
-      "南宁"
-    ],
-    "score": 79,
-    "featured": false,
-    "createdAt": "2026-12-27T09:53:51.288Z"
-  },
-  {
-    "id": "yjs-ltf80v",
-    "title": "湖南遨森电子商务有限责任公司 宣讲会 — 湖南师范大学",
-    "summary": "城市：长沙。时间：2026-12-31(周四)。地点：湖南师范大学 至善楼115教室。学校：湖南师范大学。",
-    "url": "https://my.yingjiesheng.com/xjh-006-340-141.html",
-    "source": "应届生求职网",
-    "sourceHandle": "@yingjiesheng",
-    "channel": "talk",
-    "category": "auto_ic",
-    "location": "长沙",
-    "deadline": "2026/12/31",
-    "tags": [
-      "宣讲会",
-      "校招",
-      "湖南遨森电子商务有限责任公司",
-      "湖南师范大学",
-      "长沙",
-      "车企/IC"
-    ],
-    "score": 78,
-    "featured": false,
-    "createdAt": "2026-12-27T09:53:51.288Z"
+    "createdAt": "2026-12-28T02:43:29.512Z"
   },
   {
     "id": "yjs-3us12x",
@@ -667,7 +755,7 @@
     ],
     "score": 78,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.288Z"
+    "createdAt": "2026-12-28T02:43:29.512Z"
   },
   {
     "id": "yjs-vhi3sf",
@@ -689,7 +777,7 @@
     ],
     "score": 78,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.288Z"
+    "createdAt": "2026-12-28T02:43:29.512Z"
   },
   {
     "id": "yjs-bywtf3",
@@ -711,7 +799,7 @@
     ],
     "score": 78,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.288Z"
+    "createdAt": "2026-12-28T02:43:29.512Z"
   },
   {
     "id": "yjs-ktbm4j",
@@ -734,7 +822,7 @@
     ],
     "score": 78,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.288Z"
+    "createdAt": "2026-12-28T02:43:29.512Z"
   },
   {
     "id": "yjs-qanmr4",
@@ -756,162 +844,7 @@
     ],
     "score": 78,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.288Z"
-  },
-  {
-    "id": "yjs-505ggo",
-    "title": "（多家企业） 宣讲会 — 河南大学",
-    "summary": "城市：开封。时间：2027-01-08(周五)。地点：金明校区-锥形报告厅。学校：河南大学。",
-    "url": "https://my.yingjiesheng.com/xjh-006-338-000.html",
-    "source": "应届生求职网",
-    "sourceHandle": "@yingjiesheng",
-    "channel": "talk",
-    "category": "other",
-    "location": "开封",
-    "deadline": "2027/01/08",
-    "tags": [
-      "宣讲会",
-      "校招",
-      "（多家企业）",
-      "河南大学",
-      "开封"
-    ],
-    "score": 75,
-    "featured": false,
-    "createdAt": "2026-12-27T09:53:51.288Z"
-  },
-  {
-    "id": "yjs-q3ephh",
-    "title": "福州市鼓楼区星火教育培训中心 宣讲会 — 福州大学",
-    "summary": "城市：福州。时间：2027-01-07(周四)。地点：学生活动中心117教室。学校：福州大学。",
-    "url": "https://my.yingjiesheng.com/xjh-006-340-398.html",
-    "source": "应届生求职网",
-    "sourceHandle": "@yingjiesheng",
-    "channel": "talk",
-    "category": "other",
-    "location": "福州",
-    "deadline": "2027/01/07",
-    "tags": [
-      "宣讲会",
-      "校招",
-      "福州市鼓楼区星火教育培训中心",
-      "福州大学",
-      "福州"
-    ],
-    "score": 70,
-    "featured": false,
-    "createdAt": "2026-12-27T09:53:51.288Z"
-  },
-  {
-    "id": "yjs-5w7no8",
-    "title": "苏州熠文汇智文化咨询有限公司 宣讲会 — 空中宣讲会",
-    "summary": "城市：全国。时间：2027-01-05(周二)。学校：空中宣讲会。",
-    "url": "https://my.yingjiesheng.com/xjh-006-340-247.html",
-    "source": "应届生求职网",
-    "sourceHandle": "@yingjiesheng",
-    "channel": "talk",
-    "category": "other",
-    "location": "全国",
-    "deadline": "2027/01/05",
-    "tags": [
-      "宣讲会",
-      "校招",
-      "苏州熠文汇智文化咨询有限公司",
-      "空中宣讲会",
-      "全国"
-    ],
-    "score": 70,
-    "featured": false,
-    "createdAt": "2026-12-27T09:53:51.288Z"
-  },
-  {
-    "id": "yjs-yhtwif",
-    "title": "株洲市教育局 宣讲会 — 湖南科技大学",
-    "summary": "城市：湘潭。时间：2027-01-05(周二)。地点：湖南科技大学 敏行楼C409。学校：湖南科技大学。",
-    "url": "https://my.yingjiesheng.com/xjh-006-340-498.html",
-    "source": "应届生求职网",
-    "sourceHandle": "@yingjiesheng",
-    "channel": "talk",
-    "category": "internet",
-    "location": "湘潭",
-    "deadline": "2027/01/05",
-    "tags": [
-      "宣讲会",
-      "校招",
-      "株洲市教育局",
-      "湖南科技大学",
-      "湘潭",
-      "互联网/AI"
-    ],
-    "score": 69,
-    "featured": false,
-    "createdAt": "2026-12-27T09:53:51.288Z"
-  },
-  {
-    "id": "yjs-hrg668",
-    "title": "（多家企业） 宣讲会 — 北京城市学院",
-    "summary": "城市：北京。时间：2027-01-09(周六)。地点：顺义校区2号实训楼。学校：北京城市学院。",
-    "url": "https://my.yingjiesheng.com/xjh-006-339-511.html",
-    "source": "应届生求职网",
-    "sourceHandle": "@yingjiesheng",
-    "channel": "talk",
-    "category": "other",
-    "location": "北京",
-    "deadline": "2027/01/09",
-    "tags": [
-      "宣讲会",
-      "校招",
-      "（多家企业）",
-      "北京城市学院",
-      "北京"
-    ],
-    "score": 68,
-    "featured": false,
-    "createdAt": "2026-12-27T09:53:51.288Z"
-  },
-  {
-    "id": "yjs-hrg7h6",
-    "title": "（多家企业） 宣讲会 — 北京城市学院",
-    "summary": "城市：北京。时间：2027-01-08(周五)。地点：顺义校区（一号教学楼4层大厅）。学校：北京城市学院。",
-    "url": "https://my.yingjiesheng.com/xjh-006-339-973.html",
-    "source": "应届生求职网",
-    "sourceHandle": "@yingjiesheng",
-    "channel": "talk",
-    "category": "other",
-    "location": "北京",
-    "deadline": "2027/01/08",
-    "tags": [
-      "宣讲会",
-      "校招",
-      "（多家企业）",
-      "北京城市学院",
-      "北京"
-    ],
-    "score": 68,
-    "featured": false,
-    "createdAt": "2026-12-27T09:53:51.288Z"
-  },
-  {
-    "id": "yjs-9nav00",
-    "title": "华为技术有限公司南京研究所 宣讲会 — 中国矿业大学",
-    "summary": "城市：徐州。时间：2026-12-28(周一)。地点：南湖校区博四C209。学校：中国矿业大学。",
-    "url": "https://my.yingjiesheng.com/xjh-006-339-966.html",
-    "source": "应届生求职网",
-    "sourceHandle": "@yingjiesheng",
-    "channel": "talk",
-    "category": "other",
-    "location": "徐州",
-    "deadline": "2026/12/28",
-    "tags": [
-      "宣讲会",
-      "校招",
-      "华为技术有限公司南京研究所",
-      "中国矿业大学",
-      "徐州"
-    ],
-    "score": 90,
-    "featured": true,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.512Z"
   },
   {
     "id": "yjs-inofkp",
@@ -933,29 +866,30 @@
     ],
     "score": 83,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
-    "id": "yjs-bx41qq",
-    "title": "正大集团河南区 宣讲会 — 河南大学",
-    "summary": "城市：开封。时间：2026-12-28(周一)。地点：金明校区-锥形报告厅。学校：河南大学。",
-    "url": "https://my.yingjiesheng.com/xjh-006-340-416.html",
+    "id": "yjs-7i3hfj",
+    "title": "北京学而思教育科技有限公司 宣讲会 — 中国矿业大学",
+    "summary": "城市：徐州。时间：2026-12-29(周二)。地点：南湖校区博四C302。学校：中国矿业大学。",
+    "url": "https://my.yingjiesheng.com/xjh-006-339-422.html",
     "source": "应届生求职网",
     "sourceHandle": "@yingjiesheng",
     "channel": "talk",
-    "category": "other",
-    "location": "开封",
-    "deadline": "2026/12/28",
+    "category": "internet",
+    "location": "徐州",
+    "deadline": "2026/12/29",
     "tags": [
       "宣讲会",
       "校招",
-      "正大集团河南区",
-      "河南大学",
-      "开封"
+      "北京学而思教育科技有限公司",
+      "中国矿业大学",
+      "徐州",
+      "互联网/AI"
     ],
-    "score": 83,
+    "score": 82,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
     "id": "yjs-g8ossb",
@@ -977,7 +911,7 @@
     ],
     "score": 82,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
     "id": "yjs-944yxr",
@@ -999,7 +933,7 @@
     ],
     "score": 82,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
     "id": "yjs-rfse6t",
@@ -1021,7 +955,7 @@
     ],
     "score": 82,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
     "id": "yjs-nvmdt9",
@@ -1044,7 +978,7 @@
     ],
     "score": 82,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
     "id": "yjs-jaia8j",
@@ -1067,7 +1001,7 @@
     ],
     "score": 82,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
     "id": "yjs-jasrzq",
@@ -1089,7 +1023,7 @@
     ],
     "score": 82,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
     "id": "yjs-rhs7wq",
@@ -1111,30 +1045,29 @@
     ],
     "score": 82,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
-    "id": "yjs-1nmlq",
-    "title": "招商证券股份有限公司 宣讲会 — 汕头大学",
-    "summary": "城市：汕头。时间：2026-12-28(周一)。地点：东海岸校区：E教220。学校：汕头大学。",
-    "url": "https://my.yingjiesheng.com/xjh-006-340-406.html",
+    "id": "yjs-ktybts",
+    "title": "昂立教育 宣讲会 — 苏州大学",
+    "summary": "城市：苏州。时间：2026-12-29(周二)。地点：独墅湖校区（南区）1003幢3401多媒体教室。学校：苏州大学。",
+    "url": "https://my.yingjiesheng.com/xjh-006-340-040.html",
     "source": "应届生求职网",
     "sourceHandle": "@yingjiesheng",
     "channel": "talk",
-    "category": "finance",
-    "location": "汕头",
-    "deadline": "2026/12/28",
+    "category": "other",
+    "location": "苏州",
+    "deadline": "2026/12/29",
     "tags": [
       "宣讲会",
       "校招",
-      "招商证券股份有限公司",
-      "汕头大学",
-      "汕头",
-      "金融"
+      "昂立教育",
+      "苏州大学",
+      "苏州"
     ],
-    "score": 82,
+    "score": 81,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
     "id": "yjs-lmsp4o",
@@ -1156,7 +1089,7 @@
     ],
     "score": 81,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
     "id": "yjs-8n2x29",
@@ -1179,7 +1112,7 @@
     ],
     "score": 81,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
     "id": "yjs-di1g7p",
@@ -1201,7 +1134,7 @@
     ],
     "score": 81,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
     "id": "yjs-4o7hba",
@@ -1224,51 +1157,7 @@
     ],
     "score": 81,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.287Z"
-  },
-  {
-    "id": "yjs-u4f8ek",
-    "title": "泰康之家 宣讲会 — 昆明医科大学",
-    "summary": "城市：昆明。时间：2026-12-28(周一)。地点：昆明医科大学 平政校区知行楼307教室。学校：昆明医科大学。",
-    "url": "https://my.yingjiesheng.com/xjh-006-340-029.html",
-    "source": "应届生求职网",
-    "sourceHandle": "@yingjiesheng",
-    "channel": "talk",
-    "category": "other",
-    "location": "昆明",
-    "deadline": "2026/12/28",
-    "tags": [
-      "宣讲会",
-      "校招",
-      "泰康之家",
-      "昆明医科大学",
-      "昆明"
-    ],
-    "score": 81,
-    "featured": true,
-    "createdAt": "2026-12-27T09:53:51.287Z"
-  },
-  {
-    "id": "yjs-jnz3s2",
-    "title": "中建八局发展建设公司 宣讲会 — 南京理工大学",
-    "summary": "城市：南京。时间：2026-12-28(周一)。地点：由学校安排。学校：南京理工大学。",
-    "url": "https://my.yingjiesheng.com/xjh-006-340-282.html",
-    "source": "应届生求职网",
-    "sourceHandle": "@yingjiesheng",
-    "channel": "talk",
-    "category": "other",
-    "location": "南京",
-    "deadline": "2026/12/28",
-    "tags": [
-      "宣讲会",
-      "校招",
-      "中建八局发展建设公司",
-      "南京理工大学",
-      "南京"
-    ],
-    "score": 81,
-    "featured": true,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
     "id": "yjs-66skba",
@@ -1290,7 +1179,7 @@
     ],
     "score": 80,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
     "id": "yjs-qlnqp9",
@@ -1312,7 +1201,7 @@
     ],
     "score": 80,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
     "id": "yjs-p9dlxi",
@@ -1334,29 +1223,7 @@
     ],
     "score": 80,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.287Z"
-  },
-  {
-    "id": "yjs-yn6jc2",
-    "title": "新东方 宣讲会 — 南京医科大学",
-    "summary": "城市：南京。时间：2026-12-28(周一)。地点：江宁校区博学楼A305-1。学校：南京医科大学。",
-    "url": "https://my.yingjiesheng.com/xjh-006-340-036.html",
-    "source": "应届生求职网",
-    "sourceHandle": "@yingjiesheng",
-    "channel": "talk",
-    "category": "other",
-    "location": "南京",
-    "deadline": "2026/12/28",
-    "tags": [
-      "宣讲会",
-      "校招",
-      "新东方",
-      "南京医科大学",
-      "南京"
-    ],
-    "score": 80,
-    "featured": true,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
     "id": "yjs-9uolrg",
@@ -1378,53 +1245,73 @@
     ],
     "score": 80,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
-    "id": "yjs-w72sel",
-    "title": "（多家企业） 宣讲会 — 西北农林科技大学",
-    "summary": "城市：咸阳。时间：2026-12-28(周一)。地点：西北农林科技大学 南绣山就业中心114报告厅。学校：西北农林科技大学。",
-    "url": "https://my.yingjiesheng.com/xjh-006-337-772.html",
+    "id": "yjs-gjr6mq",
+    "title": "（多家企业） 宣讲会 — 太原理工大学",
+    "summary": "城市：太原。时间：2026-12-29(周二)。地点：明向校区，学活宣讲厅237室。学校：太原理工大学。",
+    "url": "https://my.yingjiesheng.com/xjh-006-340-554.html",
     "source": "应届生求职网",
     "sourceHandle": "@yingjiesheng",
     "channel": "talk",
-    "category": "internet",
-    "location": "咸阳",
-    "deadline": "2026/12/28",
+    "category": "other",
+    "location": "太原",
+    "deadline": "2026/12/29",
     "tags": [
       "宣讲会",
       "校招",
       "（多家企业）",
-      "西北农林科技大学",
-      "咸阳",
-      "互联网/AI"
+      "太原理工大学",
+      "太原"
     ],
     "score": 80,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
-    "id": "yjs-9jpo45",
-    "title": "华锦阿美石油化工有限公司 宣讲会 — 沈阳化工大学",
-    "summary": "城市：沈阳。时间：2026-12-28(周一)。地点：2号教学楼206室\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t(更新)。学校：沈阳化工大学。",
-    "url": "https://my.yingjiesheng.com/xjh-006-340-300.html",
+    "id": "yjs-ypvo9a",
+    "title": "无锡磐达工业技术有限公司 宣讲会 — 大连外国语大学",
+    "summary": "城市：大连。时间：2026-12-29(周二)。地点：10号教学楼B区505。学校：大连外国语大学。",
+    "url": "https://my.yingjiesheng.com/xjh-006-340-533.html",
     "source": "应届生求职网",
     "sourceHandle": "@yingjiesheng",
     "channel": "talk",
-    "category": "auto_ic",
-    "location": "沈阳",
-    "deadline": "2026/12/28",
+    "category": "other",
+    "location": "大连",
+    "deadline": "2026/12/29",
     "tags": [
       "宣讲会",
       "校招",
-      "华锦阿美石油化工有限公司",
-      "沈阳化工大学",
-      "沈阳",
-      "车企/IC"
+      "无锡磐达工业技术有限公司",
+      "大连外国语大学",
+      "大连"
     ],
     "score": 80,
     "featured": true,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
+  },
+  {
+    "id": "yjs-oujtl9",
+    "title": "广西天天成长文化传播有限公司 宣讲会 — 广西民族大学",
+    "summary": "城市：南宁。时间：2026-12-29(周二)。地点：广西民族大学 相思湖校区大学生活动中心102。学校：广西民族大学。",
+    "url": "https://my.yingjiesheng.com/xjh-006-340-380.html",
+    "source": "应届生求职网",
+    "sourceHandle": "@yingjiesheng",
+    "channel": "talk",
+    "category": "other",
+    "location": "南宁",
+    "deadline": "2026/12/29",
+    "tags": [
+      "宣讲会",
+      "校招",
+      "广西天天成长文化传播有限公司",
+      "广西民族大学",
+      "南宁"
+    ],
+    "score": 79,
+    "featured": false,
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
     "id": "yjs-guny64",
@@ -1446,7 +1333,7 @@
     ],
     "score": 79,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
     "id": "yjs-plu17z",
@@ -1468,7 +1355,7 @@
     ],
     "score": 78,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
     "id": "yjs-c9b57m",
@@ -1491,7 +1378,7 @@
     ],
     "score": 78,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
     "id": "yjs-aqfutv",
@@ -1513,7 +1400,7 @@
     ],
     "score": 78,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
     "id": "yjs-fb4h9p",
@@ -1535,7 +1422,7 @@
     ],
     "score": 78,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
     "id": "yjs-v08sp9",
@@ -1557,7 +1444,7 @@
     ],
     "score": 78,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
     "id": "yjs-pfnspq",
@@ -1579,7 +1466,7 @@
     ],
     "score": 78,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
     "id": "yjs-6uf1wu",
@@ -1602,52 +1489,97 @@
     ],
     "score": 78,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
-    "id": "yjs-vhg5xe",
-    "title": "深圳市曙光中学 宣讲会 — 山东大学",
-    "summary": "城市：济南。时间：2026-12-28(周一)。地点：中心校区潍柴报告厅（就业中心第二报告厅）（18号楼西连廊A208）。学校：山东大学。",
-    "url": "https://my.yingjiesheng.com/xjh-006-340-164.html",
+    "id": "yjs-hjs9ra",
+    "title": "新疆中医药学院 宣讲会 — 兰州大学",
+    "summary": "城市：兰州。时间：2026-12-29(周二)。地点：城关校区西区学生活动中心201。学校：兰州大学。",
+    "url": "https://my.yingjiesheng.com/xjh-006-340-502.html",
     "source": "应届生求职网",
     "sourceHandle": "@yingjiesheng",
     "channel": "talk",
     "category": "other",
-    "location": "济南",
-    "deadline": "2026/12/28",
+    "companyType": "institution",
+    "location": "兰州",
+    "deadline": "2026/12/29",
     "tags": [
       "宣讲会",
       "校招",
-      "深圳市曙光中学",
-      "山东大学",
-      "济南"
+      "新疆中医药学院",
+      "兰州大学",
+      "兰州"
     ],
     "score": 78,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T02:43:29.511Z"
   },
   {
-    "id": "yjs-2cril2",
-    "title": "杭州星原驰半导体有限公司 宣讲会 — 天津科技大学",
-    "summary": "城市：天津。时间：2026-12-28(周一)。地点：泰达5-205。学校：天津科技大学。",
-    "url": "https://my.yingjiesheng.com/xjh-006-340-497.html",
+    "id": "yjs-9nav00",
+    "title": "华为技术有限公司南京研究所 宣讲会 — 中国矿业大学",
+    "summary": "城市：徐州。时间：2026-12-28(周一)。地点：南湖校区博四C209。学校：中国矿业大学。",
+    "url": "https://my.yingjiesheng.com/xjh-006-339-966.html",
     "source": "应届生求职网",
     "sourceHandle": "@yingjiesheng",
     "channel": "talk",
-    "category": "auto_ic",
-    "location": "天津",
+    "category": "other",
+    "location": "徐州",
     "deadline": "2026/12/28",
     "tags": [
       "宣讲会",
       "校招",
-      "杭州星原驰半导体有限公司",
-      "天津科技大学",
-      "天津",
-      "车企/IC"
+      "华为技术有限公司南京研究所",
+      "中国矿业大学",
+      "徐州"
     ],
-    "score": 78,
+    "score": 82,
+    "featured": true,
+    "createdAt": "2026-12-28T01:00:00.000Z"
+  },
+  {
+    "id": "yjs-bx41qq",
+    "title": "正大集团河南区 宣讲会 — 河南大学",
+    "summary": "城市：开封。时间：2026-12-28(周一)。地点：金明校区-锥形报告厅。学校：河南大学。",
+    "url": "https://my.yingjiesheng.com/xjh-006-340-416.html",
+    "source": "应届生求职网",
+    "sourceHandle": "@yingjiesheng",
+    "channel": "talk",
+    "category": "other",
+    "location": "开封",
+    "deadline": "2026/12/28",
+    "tags": [
+      "宣讲会",
+      "校招",
+      "正大集团河南区",
+      "河南大学",
+      "开封"
+    ],
+    "score": 75,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.287Z"
+    "createdAt": "2026-12-28T01:00:00.000Z"
+  },
+  {
+    "id": "yjs-1nmlq",
+    "title": "招商证券股份有限公司 宣讲会 — 汕头大学",
+    "summary": "城市：汕头。时间：2026-12-28(周一)。地点：东海岸校区：E教220。学校：汕头大学。",
+    "url": "https://my.yingjiesheng.com/xjh-006-340-406.html",
+    "source": "应届生求职网",
+    "sourceHandle": "@yingjiesheng",
+    "channel": "talk",
+    "category": "finance",
+    "location": "汕头",
+    "deadline": "2026/12/28",
+    "tags": [
+      "宣讲会",
+      "校招",
+      "招商证券股份有限公司",
+      "汕头大学",
+      "汕头",
+      "金融"
+    ],
+    "score": 74,
+    "featured": false,
+    "createdAt": "2026-12-28T01:00:00.000Z"
   },
   {
     "id": "yjs-hshudm",
@@ -1667,9 +1599,9 @@
       "南昌大学",
       "南昌"
     ],
-    "score": 82,
-    "featured": true,
-    "createdAt": "2026-12-27T09:53:51.286Z"
+    "score": 74,
+    "featured": false,
+    "createdAt": "2026-12-28T01:00:00.000Z"
   },
   {
     "id": "yjs-40d2kh",
@@ -1690,9 +1622,9 @@
       "吉林大学",
       "长春"
     ],
-    "score": 82,
-    "featured": true,
-    "createdAt": "2026-12-27T09:53:51.286Z"
+    "score": 74,
+    "featured": false,
+    "createdAt": "2026-12-28T01:00:00.000Z"
   },
   {
     "id": "yjs-1xeknh",
@@ -1712,9 +1644,143 @@
       "四川大学",
       "成都"
     ],
-    "score": 82,
-    "featured": true,
-    "createdAt": "2026-12-27T09:53:51.286Z"
+    "score": 74,
+    "featured": false,
+    "createdAt": "2026-12-28T01:00:00.000Z"
+  },
+  {
+    "id": "yjs-u4f8ek",
+    "title": "泰康之家 宣讲会 — 昆明医科大学",
+    "summary": "城市：昆明。时间：2026-12-28(周一)。地点：昆明医科大学 平政校区知行楼307教室。学校：昆明医科大学。",
+    "url": "https://my.yingjiesheng.com/xjh-006-340-029.html",
+    "source": "应届生求职网",
+    "sourceHandle": "@yingjiesheng",
+    "channel": "talk",
+    "category": "other",
+    "location": "昆明",
+    "deadline": "2026/12/28",
+    "tags": [
+      "宣讲会",
+      "校招",
+      "泰康之家",
+      "昆明医科大学",
+      "昆明"
+    ],
+    "score": 73,
+    "featured": false,
+    "createdAt": "2026-12-28T01:00:00.000Z"
+  },
+  {
+    "id": "yjs-jnz3s2",
+    "title": "中建八局发展建设公司 宣讲会 — 南京理工大学",
+    "summary": "城市：南京。时间：2026-12-28(周一)。地点：由学校安排。学校：南京理工大学。",
+    "url": "https://my.yingjiesheng.com/xjh-006-340-282.html",
+    "source": "应届生求职网",
+    "sourceHandle": "@yingjiesheng",
+    "channel": "talk",
+    "category": "other",
+    "location": "南京",
+    "deadline": "2026/12/28",
+    "tags": [
+      "宣讲会",
+      "校招",
+      "中建八局发展建设公司",
+      "南京理工大学",
+      "南京"
+    ],
+    "score": 73,
+    "featured": false,
+    "createdAt": "2026-12-28T01:00:00.000Z"
+  },
+  {
+    "id": "yjs-tcdo18",
+    "title": "上海圣工实业有限公司 宣讲会 — 东华大学",
+    "summary": "城市：上海。时间：2026-12-28(周一)。地点：松2101。学校：东华大学。",
+    "url": "https://my.yingjiesheng.com/xjh-006-340-552.html",
+    "source": "应届生求职网",
+    "sourceHandle": "@yingjiesheng",
+    "channel": "talk",
+    "category": "other",
+    "location": "上海",
+    "deadline": "2026/12/28",
+    "tags": [
+      "宣讲会",
+      "校招",
+      "上海圣工实业有限公司",
+      "东华大学",
+      "上海"
+    ],
+    "score": 73,
+    "featured": false,
+    "createdAt": "2026-12-28T01:00:00.000Z"
+  },
+  {
+    "id": "yjs-yn6jc2",
+    "title": "新东方 宣讲会 — 南京医科大学",
+    "summary": "城市：南京。时间：2026-12-28(周一)。地点：江宁校区博学楼A305-1。学校：南京医科大学。",
+    "url": "https://my.yingjiesheng.com/xjh-006-340-036.html",
+    "source": "应届生求职网",
+    "sourceHandle": "@yingjiesheng",
+    "channel": "talk",
+    "category": "other",
+    "location": "南京",
+    "deadline": "2026/12/28",
+    "tags": [
+      "宣讲会",
+      "校招",
+      "新东方",
+      "南京医科大学",
+      "南京"
+    ],
+    "score": 72,
+    "featured": false,
+    "createdAt": "2026-12-28T01:00:00.000Z"
+  },
+  {
+    "id": "yjs-w72sel",
+    "title": "（多家企业） 宣讲会 — 西北农林科技大学",
+    "summary": "城市：咸阳。时间：2026-12-28(周一)。地点：西北农林科技大学 南绣山就业中心114报告厅。学校：西北农林科技大学。",
+    "url": "https://my.yingjiesheng.com/xjh-006-337-772.html",
+    "source": "应届生求职网",
+    "sourceHandle": "@yingjiesheng",
+    "channel": "talk",
+    "category": "internet",
+    "location": "咸阳",
+    "deadline": "2026/12/28",
+    "tags": [
+      "宣讲会",
+      "校招",
+      "（多家企业）",
+      "西北农林科技大学",
+      "咸阳",
+      "互联网/AI"
+    ],
+    "score": 72,
+    "featured": false,
+    "createdAt": "2026-12-28T01:00:00.000Z"
+  },
+  {
+    "id": "yjs-9jpo45",
+    "title": "华锦阿美石油化工有限公司 宣讲会 — 沈阳化工大学",
+    "summary": "城市：沈阳。时间：2026-12-28(周一)。地点：2号教学楼206室\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t(更新)。学校：沈阳化工大学。",
+    "url": "https://my.yingjiesheng.com/xjh-006-340-300.html",
+    "source": "应届生求职网",
+    "sourceHandle": "@yingjiesheng",
+    "channel": "talk",
+    "category": "auto_ic",
+    "location": "沈阳",
+    "deadline": "2026/12/28",
+    "tags": [
+      "宣讲会",
+      "校招",
+      "华锦阿美石油化工有限公司",
+      "沈阳化工大学",
+      "沈阳",
+      "车企/IC"
+    ],
+    "score": 72,
+    "featured": false,
+    "createdAt": "2026-12-28T01:00:00.000Z"
   },
   {
     "id": "yjs-c9wnnp",
@@ -1734,9 +1800,9 @@
       "福州大学",
       "福州"
     ],
-    "score": 80,
-    "featured": true,
-    "createdAt": "2026-12-27T09:53:51.286Z"
+    "score": 72,
+    "featured": false,
+    "createdAt": "2026-12-28T01:00:00.000Z"
   },
   {
     "id": "yjs-w3pfr3",
@@ -1756,9 +1822,9 @@
       "南京中医药大学",
       "南京"
     ],
-    "score": 80,
-    "featured": true,
-    "createdAt": "2026-12-27T09:53:51.286Z"
+    "score": 72,
+    "featured": false,
+    "createdAt": "2026-12-28T01:00:00.000Z"
   },
   {
     "id": "yjs-q5okz5",
@@ -1779,9 +1845,9 @@
       "北京师范大学",
       "北京"
     ],
-    "score": 80,
-    "featured": true,
-    "createdAt": "2026-12-27T09:53:51.286Z"
+    "score": 72,
+    "featured": false,
+    "createdAt": "2026-12-28T01:00:00.000Z"
   },
   {
     "id": "yjs-alonme",
@@ -1802,9 +1868,121 @@
       "苏州",
       "互联网/AI"
     ],
-    "score": 80,
-    "featured": true,
-    "createdAt": "2026-12-27T09:53:51.286Z"
+    "score": 72,
+    "featured": false,
+    "createdAt": "2026-12-28T01:00:00.000Z"
+  },
+  {
+    "id": "yjs-zfc18i",
+    "title": "水利部派驻流域管理机构（长江水利委员会）所属事业单位 宣讲会 — 昆明理工大学",
+    "summary": "城市：昆明。时间：2026-12-28(周一)。地点：毕业生就业市场104。学校：昆明理工大学。",
+    "url": "https://my.yingjiesheng.com/xjh-006-340-512.html",
+    "source": "应届生求职网",
+    "sourceHandle": "@yingjiesheng",
+    "channel": "talk",
+    "category": "other",
+    "location": "昆明",
+    "deadline": "2026/12/28",
+    "tags": [
+      "宣讲会",
+      "校招",
+      "水利部派驻流域管理机构（长江水利委员会）所属事业单位",
+      "昆明理工大学",
+      "昆明"
+    ],
+    "score": 72,
+    "featured": false,
+    "createdAt": "2026-12-28T01:00:00.000Z"
+  },
+  {
+    "id": "yjs-jx9ddj",
+    "title": "河南省医学科学院 宣讲会 — 吉林大学",
+    "summary": "城市：长春。时间：2026-12-28(周一)。地点：新民—基础医学院2楼报告厅。学校：吉林大学。",
+    "url": "https://my.yingjiesheng.com/xjh-006-340-499.html",
+    "source": "应届生求职网",
+    "sourceHandle": "@yingjiesheng",
+    "channel": "talk",
+    "category": "other",
+    "companyType": "institution",
+    "location": "长春",
+    "deadline": "2026/12/28",
+    "tags": [
+      "宣讲会",
+      "校招",
+      "河南省医学科学院",
+      "吉林大学",
+      "长春"
+    ],
+    "score": 71,
+    "featured": false,
+    "createdAt": "2026-12-28T01:00:00.000Z"
+  },
+  {
+    "id": "yjs-bxt2fz",
+    "title": "（多家企业） 宣讲会 — 盐城工学院",
+    "summary": "城市：盐城。时间：2026-12-28(周一)。地点：希望大道校区大学生就业市场。学校：盐城工学院。",
+    "url": "https://my.yingjiesheng.com/xjh-006-340-527.html",
+    "source": "应届生求职网",
+    "sourceHandle": "@yingjiesheng",
+    "channel": "talk",
+    "category": "other",
+    "location": "盐城",
+    "deadline": "2026/12/28",
+    "tags": [
+      "宣讲会",
+      "校招",
+      "（多家企业）",
+      "盐城工学院",
+      "盐城"
+    ],
+    "score": 71,
+    "featured": false,
+    "createdAt": "2026-12-28T01:00:00.000Z"
+  },
+  {
+    "id": "yjs-vhg5xe",
+    "title": "深圳市曙光中学 宣讲会 — 山东大学",
+    "summary": "城市：济南。时间：2026-12-28(周一)。地点：中心校区潍柴报告厅（就业中心第二报告厅）（18号楼西连廊A208）。学校：山东大学。",
+    "url": "https://my.yingjiesheng.com/xjh-006-340-164.html",
+    "source": "应届生求职网",
+    "sourceHandle": "@yingjiesheng",
+    "channel": "talk",
+    "category": "other",
+    "location": "济南",
+    "deadline": "2026/12/28",
+    "tags": [
+      "宣讲会",
+      "校招",
+      "深圳市曙光中学",
+      "山东大学",
+      "济南"
+    ],
+    "score": 70,
+    "featured": false,
+    "createdAt": "2026-12-28T01:00:00.000Z"
+  },
+  {
+    "id": "yjs-2cril2",
+    "title": "杭州星原驰半导体有限公司 宣讲会 — 天津科技大学",
+    "summary": "城市：天津。时间：2026-12-28(周一)。地点：泰达5-205。学校：天津科技大学。",
+    "url": "https://my.yingjiesheng.com/xjh-006-340-497.html",
+    "source": "应届生求职网",
+    "sourceHandle": "@yingjiesheng",
+    "channel": "talk",
+    "category": "auto_ic",
+    "location": "天津",
+    "deadline": "2026/12/28",
+    "tags": [
+      "宣讲会",
+      "校招",
+      "杭州星原驰半导体有限公司",
+      "天津科技大学",
+      "天津",
+      "车企/IC"
+    ],
+    "score": 70,
+    "featured": false,
+    "createdAt": "2026-12-28T01:00:00.000Z"
   },
   {
     "id": "yjs-pn5vhz",
@@ -1825,9 +2003,9 @@
       "东北师范大学",
       "长春"
     ],
-    "score": 78,
+    "score": 70,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.286Z"
+    "createdAt": "2026-12-28T01:00:00.000Z"
   },
   {
     "id": "yjs-vujiaz",
@@ -1847,9 +2025,9 @@
       "衡阳师范学院",
       "衡阳"
     ],
-    "score": 78,
+    "score": 70,
     "featured": false,
-    "createdAt": "2026-12-27T09:53:51.286Z"
+    "createdAt": "2026-12-28T01:00:00.000Z"
   },
   {
     "id": "yjs-fk0qqn",
