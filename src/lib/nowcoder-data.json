@@ -396,6 +396,78 @@
     "createdAt": "2026-12-11T13:56:39.000Z"
   },
   {
+    "id": "nowcoder-29509",
+    "title": "北京北辰实业集团有限责任公司 — 27届秋招",
+    "summary": "市属国企薪酬福利规范，保障稳定，会展与地产双主业，平台资源优质。。招聘批次：27届秋招。工作地点：北京。招聘岗位：后端开发、前端开发、客户端开发、测试、数据等。",
+    "url": "https://jqzp.fesco.com.cn/companydetails?infoid=MzAw&cmierscode=cde3c965a8bf4853a7154dd22a542e6e",
+    "source": "牛客网",
+    "sourceHandle": "@nowcoder",
+    "channel": "campus",
+    "category": "internet",
+    "location": "北京",
+    "deadline": "2027/01/11",
+    "tags": [
+      "北京北辰实业集团有限责任公司",
+      "校招",
+      "秋招",
+      "互联网/AI",
+      "北京"
+    ],
+    "score": 77,
+    "featured": false,
+    "createdAt": "2026-12-11T13:54:56.000Z"
+  },
+  {
+    "id": "nowcoder-1027",
+    "title": "Momenta — 27届秋招",
+    "summary": "薪资水平高，激励机制完善，技术氛围浓厚，可参与前沿自动驾驶研发。。招聘批次：27届秋招。工作地点：苏州、北京、上海。招聘岗位：后端开发、测试、数据、人工智能/算法、研发工程师等。",
+    "url": "https://momenta.jobs.feishu.cn/campus/?keywords=&category=&location=&project=7664524042879830335&type=&job_hot_flag=&current=1&limit=10&functionCategory=&tag=",
+    "source": "牛客网",
+    "sourceHandle": "@nowcoder",
+    "channel": "campus",
+    "category": "auto_ic",
+    "companyType": "foreign",
+    "location": "苏州、北京、上海",
+    "deadline": "2027/01/10",
+    "tags": [
+      "Momenta",
+      "校招",
+      "秋招",
+      "车企/IC",
+      "苏州",
+      "北京",
+      "上海",
+      "硬件",
+      "数据服务"
+    ],
+    "score": 77,
+    "featured": false,
+    "createdAt": "2026-12-11T13:36:46.000Z"
+  },
+  {
+    "id": "nowcoder-4858",
+    "title": "博众精工 — 27届秋招",
+    "summary": "薪酬体系规范，研发体量较大，福利完善，可深度参与自动化装备研发。。招聘批次：27届秋招。工作地点：常州、苏州、嘉兴、厦门、长沙、宜宾、上海。招聘岗位：后端开发、人工智能/算法、研发工程师、硬件工程师、电子/半导体等。",
+    "url": "https://bozhon3.zhiye.com/campus/jobs",
+    "source": "牛客网",
+    "sourceHandle": "@nowcoder",
+    "channel": "campus",
+    "category": "other",
+    "location": "常州、苏州、嘉兴、厦门、长沙、宜宾、上海",
+    "deadline": "2027/01/10",
+    "tags": [
+      "博众精工",
+      "校招",
+      "秋招",
+      "常州",
+      "苏州",
+      "嘉兴"
+    ],
+    "score": 77,
+    "featured": false,
+    "createdAt": "2026-12-11T13:33:46.000Z"
+  },
+  {
     "id": "nowcoder-152965",
     "title": "太初元碁 — 27届校招",
     "summary": "技术氛围浓厚，福利待遇完备。招聘批次：27届校招。工作地点：无锡、北京、上海。招聘岗位：后端开发、前端开发、客户端开发、测试、数据等。",
