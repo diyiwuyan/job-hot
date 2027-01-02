@@ -8,7 +8,9 @@
     "prebuild": "tsx scripts/parse-campus2026.ts && tsx scripts/parse-campus-shame.ts && tsx scripts/parse-nowcoder.ts && tsx scripts/parse-deepoffer.ts && tsx scripts/parse-guopin.ts && tsx scripts/parse-yingjiesheng.ts && tsx scripts/parse-campus2027.ts && tsx scripts/parse-picrew-campus.ts && tsx scripts/parse-official-campus.ts && tsx scripts/generate-pages.ts",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.108.2",
@@ -18,13 +20,19 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
-    "@types/node": "^20",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^24.19.5",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^5.2.0",
     "eslint": "^9",
     "eslint-config-next": "16.2.6",
+    "jsdom": "^31.3.0",
     "tailwindcss": "^4",
     "tsx": "^4.21.0",
-    "typescript": "^5"
+    "typescript": "^5",
+    "vite-tsconfig-paths": "^6.1.1",
+    "vitest": "^4.1.12"
   }
 }

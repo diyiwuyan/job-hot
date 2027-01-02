@@ -15,8 +15,29 @@
 
 import * as fs from 'fs';
 import * as path from 'path';
-import type { FeedItem, FeedDay, Channel, Category } from '../src/lib/types';
+import type { FeedItem } from '../src/lib/types';
 import { inferMajors } from '../src/lib/majors';
+import {
+  ITEMS_PER_PAGE,
+  FEED_CUTOFF_DATE,
+  CHANNELS,
+  CATEGORIES,
+  toBeijingDateKey,
+  getTimestamp,
+  dedupByScore,
+  retagTalkChannels,
+  sortByCreatedAtDesc,
+  filterByChannel,
+  filterByCategory,
+  sortItems,
+  paginateFeed,
+  compactUrl,
+  compactDate,
+  detailBucketOf,
+  extractTopCities,
+  urlPrefixMap,
+  type PageData,
+} from '../src/lib/feed-core';
 
 // ─── Import and merge data (same logic as data.ts) ──────────────────
 const dataDir = path.join(__dirname, '..', 'src', 'lib');
@@ -27,7 +48,7 @@ function loadJson(filename: string): FeedItem[] {
   return JSON.parse(fs.readFileSync(filepath, 'utf8'));
 }
 
-const cutoffDate = new Date('2026-06-01T00:00:00Z');
+const cutoffDate = FEED_CUTOFF_DATE;
 
 // Filter out items with createdAt in the future
 const now = new Date();
@@ -49,137 +70,15 @@ const allItems: FeedItem[] = [
 
 console.log(`[generate-pages] Items after filtering (future excluded): ${allItems.length}`);
 
-// Deduplicate
-const seen = new Map<string, FeedItem>();
-for (const item of allItems) {
-  const existing = seen.get(item.id);
-  if (!existing || item.score > existing.score) {
-    seen.set(item.id, item);
-  }
-}
+// Deduplicate (keep highest score per id)
+const deduped = dedupByScore(allItems);
 
 // Re-tag items with "宣讲会" tag as channel='talk' (was 'campus')
-for (const item of seen.values()) {
-  if (item.tags.includes('宣讲会')) {
-    item.channel = 'talk' as Channel;
-  }
-}
+retagTalkChannels(deduped);
 
-const feedItems = [...seen.values()].sort(
-  (a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime()
-);
+const feedItems = sortByCreatedAtDesc(deduped);
 
-// ─── Beijing time helpers (with memoization) ────────────────────────
-const dateKeyCache = new Map<string, string>();
-const dateCNCache = new Map<string, string>();
-const dateTimestampCache = new Map<string, number>();
-
-function toBeijingDateKey(dateString: string): string {
-  let cached = dateKeyCache.get(dateString);
-  if (cached !== undefined) return cached;
-  const date = new Date(dateString);
-  const bjTime = new Date(date.getTime() + 8 * 60 * 60 * 1000);
-  const y = bjTime.getUTCFullYear();
-  const m = String(bjTime.getUTCMonth() + 1).padStart(2, '0');
-  const d = String(bjTime.getUTCDate()).padStart(2, '0');
-  cached = `${y}-${m}-${d}`;
-  dateKeyCache.set(dateString, cached);
-  return cached;
-}
-
-function formatDateCN(dateString: string): string {
-  let cached = dateCNCache.get(dateString);
-  if (cached !== undefined) return cached;
-  const date = new Date(dateString);
-  const bjTime = new Date(date.getTime() + 8 * 60 * 60 * 1000);
-  const m = bjTime.getUTCMonth() + 1;
-  const d = bjTime.getUTCDate();
-  cached = `${m}月${d}日`;
-  dateCNCache.set(dateString, cached);
-  return cached;
-}
-
-function getTimestamp(dateString: string): number {
-  let cached = dateTimestampCache.get(dateString);
-  if (cached !== undefined) return cached;
-  cached = new Date(dateString).getTime();
-  dateTimestampCache.set(dateString, cached);
-  return cached;
-}
-
-// ─── Feed logic (mirrors feed.ts) ───────────────────────────────────
-const ITEMS_PER_PAGE = 30;
-
-const channels: Channel[] = ['all', 'campus', 'intern', 'talk'];
-const categories: Category[] = ['all', 'internet', 'foreign', 'game', 'auto_ic', 'finance', 'security', 'other'];
-
-function filterByChannel(items: FeedItem[], channel: Channel): FeedItem[] {
-  if (channel === 'all') return items;
-  return items.filter(item => item.channel === channel);
-}
-
-function filterByCategory(items: FeedItem[], category: Category): FeedItem[] {
-  if (category === 'all') return items;
-  return items.filter(item => item.category === category);
-}
-
-function sortItems(items: FeedItem[]): FeedItem[] {
-  return [...items].sort((a, b) => {
-    const dayA = toBeijingDateKey(a.createdAt);
-    const dayB = toBeijingDateKey(b.createdAt);
-    if (dayA !== dayB) return dayB.localeCompare(dayA);
-    if (a.featured && !b.featured) return -1;
-    if (!a.featured && b.featured) return 1;
-    if (b.score !== a.score) return b.score - a.score;
-    return getTimestamp(b.createdAt) - getTimestamp(a.createdAt);
-  });
-}
-
-function groupByDate(items: FeedItem[]): FeedDay[] {
-  const groups = new Map<string, FeedItem[]>();
-  // items are already sorted, just group them
-  for (const item of items) {
-    const dateKey = formatDateCN(item.createdAt);
-    if (!groups.has(dateKey)) groups.set(dateKey, []);
-    groups.get(dateKey)!.push(item);
-  }
-
-  const days: FeedDay[] = [];
-  groups.forEach((dayItems, date) => {
-    days.push({ date, items: dayItems });
-  });
-
-  days.sort((a, b) => {
-    return getTimestamp(b.items[0].createdAt) - getTimestamp(a.items[0].createdAt);
-  });
-
-  return days;
-}
-
-interface PageData {
-  days: FeedDay[];
-  currentPage: number;
-  totalPages: number;
-}
-
-function generateFeed(channel: Channel, category: Category, page: number): PageData {
-  let filtered = feedItems;
-  filtered = filterByChannel(filtered, channel);
-  filtered = filterByCategory(filtered, category);
-  filtered = sortItems(filtered);
-
-  const totalItems = filtered.length;
-  const totalPages = Math.ceil(totalItems / ITEMS_PER_PAGE);
-  const validPage = Math.max(1, Math.min(page, totalPages || 1));
-  const startIndex = (validPage - 1) * ITEMS_PER_PAGE;
-  const endIndex = startIndex + ITEMS_PER_PAGE;
-  const paginatedItems = filtered.slice(startIndex, endIndex);
-  const days = groupByDate(paginatedItems);
-
-  return { days, currentPage: validPage, totalPages };
-}
-
-// ─── Generate files ─────────────────────────────────────────────────
+// ─── 分页生成（纯逻辑在 src/lib/feed-core.ts）─────────────────────
 const outDir = path.join(__dirname, '..', 'public', 'api', 'feed');
 fs.mkdirSync(outDir, { recursive: true });
 
@@ -194,8 +93,8 @@ let fileCount = 0;
 // Pre-sort each channel×category combination once, then paginate from cache
 const sortedCache = new Map<string, FeedItem[]>();
 
-for (const channel of channels) {
-  for (const category of categories) {
+for (const channel of CHANNELS) {
+  for (const category of CATEGORIES) {
     const key = `${channel}-${category}`;
     let filtered = feedItems;
     filtered = filterByChannel(filtered, channel);
@@ -209,13 +108,7 @@ for (const channel of channels) {
     const totalPages = Math.ceil(sorted.length / ITEMS_PER_PAGE);
 
     for (let page = 1; page <= totalPages; page++) {
-      const validPage = Math.max(1, Math.min(page, totalPages));
-      const startIndex = (validPage - 1) * ITEMS_PER_PAGE;
-      const endIndex = startIndex + ITEMS_PER_PAGE;
-      const paginatedItems = sorted.slice(startIndex, endIndex);
-      const days = groupByDate(paginatedItems);
-
-      const data: PageData = { days, currentPage: validPage, totalPages };
+      const data: PageData = paginateFeed(sorted, page);
       const filename = `${channel}-${category}-${page}.json`;
       fs.writeFileSync(
         path.join(outDir, filename),
@@ -276,33 +169,6 @@ const categoryCodeMap: Record<string, string> = {
   'security': 'sec',
   'other': 'oth',
 };
-
-// URL prefix → single-char code (top domains by frequency)
-const urlPrefixMap: Record<string, string> = {
-  'https://mp.weixin.qq.com': 'W',
-  'https://www.iguopin.com': 'G',
-  'https://app.mokahr.com': 'M',
-  'https://my.yingjiesheng.com': 'Y',
-  'https://wecruit.hotjob.cn': 'H',
-  'https://campus.51job.com': 'J',
-  'http://mp.weixin.qq.com': 'w',
-  'https://www.wjx.cn': 'X',
-  'https://xiaoyuan.zhaopin.com': 'Z',
-  'https://recruit.cscec.com': 'C',
-  'https://xyz.51job.com': 'j',
-  'https://xym.51job.com': 'y',
-};
-
-function compactUrl(url: string): string {
-  for (const [prefix, code] of Object.entries(urlPrefixMap)) {
-    if (url.startsWith(prefix)) return code + url.slice(prefix.length);
-  }
-  return url;
-}
-
-function compactDate(iso: string): string {
-  return iso.slice(0, 10);
-}
 
 // 专业大类 → 短码（用于压缩搜索分片体积）
 const majorCodeMap: Record<string, string> = {
@@ -378,15 +244,6 @@ for (const [ch, items] of Object.entries(channelShards)) {
 // 这里按 id 的哈希均匀分散到 64 个小桶，详情页只需下载对应桶（每桶通常 <50KB）。
 // 详情桶保留完整摘要及来源提供的 JD 字段；招聘列表仍使用轻量短摘要。
 const detailFields = ['title', 'summary', 'url', 'source', 'channel', 'category', 'tags', 'createdAt', 'companyType', 'location', 'deadline', 'recruitmentType', 'educationRequired', 'majorRequired', 'salaryRange', 'headcount', 'benefits', 'description', 'requirements'];
-
-const DETAIL_BUCKET_COUNT = 64;
-// 简单稳定哈希（djb2），与客户端 bucketOf 保持完全一致。
-function detailBucketOf(id: string): string {
-  let h = 5381;
-  for (let i = 0; i < id.length; i++) h = ((h << 5) + h + id.charCodeAt(i)) & 0xffffffff;
-  const idx = Math.abs(h) % DETAIL_BUCKET_COUNT;
-  return `b${idx}`;
-}
 
 const detailBuckets: Record<string, { k: string[]; u: Record<string, string>; s: Record<string, string>; c: Record<string, string>; g: Record<string, string>; d: Record<string, (string | number)[]> }> = {};
 
@@ -467,27 +324,8 @@ const featuredItems = feedItems
   .sort((a, b) => b.score - a.score)
   .slice(0, 10);
 
-// ─── Extract city list from tags for city filter ────────────────────
-// Cities appear in tags of items from yingjiesheng (宣讲会) and guopin/deepoffer.
-// We extract them from summary patterns like "城市：{city}" or "工作地点：{city}".
-const cityCount = new Map<string, number>();
-const cityPattern = /(?:城市|工作地点)[：:]\s*([^。\n]+)/;
-for (const item of feedItems) {
-  const match = item.summary.match(cityPattern);
-  if (match) {
-    // Some items have multiple cities separated by "、" or "，" or "/"
-    const cities = match[1].split(/[、，,/]/).map(c => c.trim()).filter(c => c.length > 0 && c.length <= 10);
-    for (const city of cities) {
-      cityCount.set(city, (cityCount.get(city) || 0) + 1);
-    }
-  }
-}
-
-// Sort by frequency, take top 30 cities
-const topCities = [...cityCount.entries()]
-  .sort((a, b) => b[1] - a[1])
-  .slice(0, 30)
-  .map(([city]) => city);
+// ─── Extract city list from summary for city filter ─────────────────
+const topCities = extractTopCities(feedItems, 30);
 
 console.log(`[generate-pages] Top cities (${topCities.length}): ${topCities.slice(0, 10).join(', ')}...`);
 

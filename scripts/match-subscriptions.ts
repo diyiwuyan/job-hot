@@ -18,40 +18,12 @@
 import * as fs from 'fs';
 import * as path from 'path';
 import { syncCareerAtlas } from './seed-career-atlas';
-
-// ─── Types ───────────────────────────────────────────────────
-interface FeedItem {
-  id: string;
-  title: string;
-  summary: string;
-  url: string;
-  source: string;
-  channel: string;
-  category: string;
-  companyType?: string;
-  location?: string;
-  deadline?: string;
-  tags: string[];
-  score: number;
-  createdAt: string;
-}
-
-interface Subscription {
-  id: string;
-  user_id: string;
-  keywords: string[];
-  categories: string[];
-  company_types: string[];
-  cities: string[];
-  channels: string[];
-  push_frequency: string;
-  is_active: boolean;
-}
-
-interface MatchResult {
-  reasons: string[];
-  score: number;
-}
+import {
+  matchItem,
+  extractCompanyName,
+  type FeedItem,
+  type Subscription,
+} from '../src/lib/subscription-match';
 
 // ─── Config ──────────────────────────────────────────────────
 const SUPABASE_URL = process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL || '';
@@ -132,98 +104,6 @@ function loadFeedItems(): FeedItem[] {
   }
 
   return allItems;
-}
-
-// ─── Match logic ─────────────────────────────────────────────
-function matchItem(item: FeedItem, sub: Subscription): MatchResult | null {
-  const matchedKeywords: string[] = [];
-  const reasons: string[] = [];
-  let score = 10;
-
-  // Keyword matching (against title, summary, tags, source)
-  const searchText = [item.title, item.summary, ...item.tags, item.source, item.location || ''].join(' ').toLowerCase();
-  const titleText = item.title.toLowerCase();
-
-  for (const kw of sub.keywords) {
-    if (searchText.includes(kw.toLowerCase())) {
-      matchedKeywords.push(kw);
-    }
-  }
-
-  // If keywords are set but none matched, skip
-  if (sub.keywords.length > 0 && matchedKeywords.length === 0) {
-    return null;
-  }
-  if (matchedKeywords.length > 0) {
-    const titleHits = matchedKeywords.filter((keyword) => titleText.includes(keyword.toLowerCase())).length;
-    score += Math.min(50, 25 + matchedKeywords.length * 8 + titleHits * 5);
-    reasons.push(...matchedKeywords.slice(0, 4));
-  }
-
-  // Category filter
-  if (sub.categories.length > 0 && !sub.categories.includes(item.category)) {
-    return null;
-  }
-  if (sub.categories.includes(item.category)) {
-    score += 10;
-    reasons.push('行业匹配');
-  }
-
-  // Company type filter
-  if (sub.company_types.length > 0 && item.companyType && !sub.company_types.includes(item.companyType)) {
-    return null;
-  }
-  if (item.companyType && sub.company_types.includes(item.companyType)) {
-    score += 10;
-    reasons.push('企业类型匹配');
-  }
-
-  // Channel filter
-  if (sub.channels.length > 0 && !sub.channels.includes(item.channel)) {
-    return null;
-  }
-  if (sub.channels.includes(item.channel)) {
-    score += 10;
-    reasons.push(item.channel === 'intern' ? '实习' : item.channel === 'campus' ? '校招' : item.channel);
-  }
-
-  // City filter
-  if (sub.cities.length > 0 && item.location) {
-    const locationLower = item.location.toLowerCase();
-    const cityMatch = sub.cities.some(city => locationLower.includes(city.toLowerCase()));
-    if (!cityMatch) return null;
-    const matchedCity = sub.cities.find((city) => locationLower.includes(city.toLowerCase()));
-    if (matchedCity) {
-      score += 10;
-      reasons.push(matchedCity);
-    }
-  }
-
-  // If no keywords set but filters match, still count it
-  // (but only if at least one filter is active to avoid matching everything)
-  if (sub.keywords.length === 0 &&
-      sub.categories.length === 0 &&
-      sub.company_types.length === 0 &&
-      sub.channels.length === 0 &&
-      sub.cities.length === 0) {
-    return null; // No criteria set at all
-  }
-
-  const ageHours = Math.max(0, (Date.now() - new Date(item.createdAt).getTime()) / 3600000);
-  score += ageHours <= 24 ? 10 : 5;
-  if (ageHours <= 24) reasons.push('24小时内更新');
-
-  return {
-    reasons: reasons.length > 0 ? Array.from(new Set(reasons)).slice(0, 6) : ['方向筛选匹配'],
-    score: Math.min(100, score),
-  };
-}
-
-// ─── Extract company name from title ─────────────────────────
-function extractCompanyName(title: string): string {
-  // Titles are usually "公司名 — 岗位/描述"
-  const parts = title.split(' — ');
-  return parts[0] || title;
 }
 
 // ─── Main ────────────────────────────────────────────────────

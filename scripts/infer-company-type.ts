@@ -118,25 +118,31 @@ export function inferCompanyType(companyName: string): CompanyType | undefined {
 
   // 1. Bank detection (highest priority — banks are also state-owned but need separate category)
   if (BANK_KEYWORDS.some(k => name.includes(k))) return 'bank';
-  if (BANK_REGEX.test(name) && !/网络安全|信息安全|安全银行/.test(name)) return 'bank';
+  // 排除安全类公司误判：BANK_REGEX 的负向前瞻只检查 "Bank" 之后的文本，
+  // "Cybersecurity Bank" 这类 cyber 在 Bank 之前的名字会漏过，这里再全局排除一次。
+  if (BANK_REGEX.test(name) && !/网络安全|信息安全|安全银行|cyber/i.test(name)) return 'bank';
 
   // 2. Central SOE detection
   if (CENTRAL_SOE_PREFIXES.some(prefix => name.includes(prefix))) return 'state';
 
-  // 3. Generic SOE patterns
+  // 3. Precise institution detection — must run BEFORE the generic SOE regex,
+  //    otherwise "国家气象局/国家地震局/中国气象局" gets swallowed by the
+  //    /^国家\S{2,}...局/ SOE pattern (气象局/地震局 are 事业单位, not SOEs).
+  if (INSTITUTION_REGEX.test(name)) return 'institution';
+
+  // 4. Generic SOE patterns
   for (const re of SOE_KEYWORDS) {
     if (re.test(name)) return 'state';
   }
 
-  // 4. Institution detection (research institutes, universities acting as employers, etc.)
-  if (INSTITUTION_REGEX.test(name)) return 'institution';
+  // 5. Institution detection (research institutes, universities acting as employers, etc.)
   // Less strict: check if name contains institution keywords (but be careful with false positives)
   // For example "XX研究院" is institution, but "XX研究院有限公司" might be private
   for (const kw of INSTITUTION_KEYWORDS) {
     if (name.endsWith(kw) && !name.includes('有限公司')) return 'institution';
   }
 
-  // 5. Foreign company detection
+  // 6. Foreign company detection
   if (FOREIGN_KEYWORDS.some(k => name.includes(k))) return 'foreign';
   // Heuristic: company name is mostly English/non-Chinese
   const chineseRatio = (name.match(/[\u4e00-\u9fff]/g) || []).length / name.length;
